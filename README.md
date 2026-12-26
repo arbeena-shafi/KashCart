@@ -156,3 +156,55 @@ Open the project folder in Visual Studio Code and use the Live Server extension 
 ## Project Objective
 
 KashCart demonstrates the development of a multi-user e-commerce application involving frontend development, backend API integration, database management, authentication, authorization and business-oriented dashboard functionality.
+ 
+ ## Application Screenshots
+
+The following screenshots demonstrate the customer interface, seller dashboard, product management and other features of KashCart.
+
+### Customer Module
+
+![Customer Homepage](Screenshots/01-customer-homepage.png)
+
+![Multi-Seller View](Screenshots/02-multi-seller-view.png)
+
+![Product Browsing](Screenshots/03-product-browsing.png)
+
+![Product Browsing - Additional View](Screenshots/03-product-browsing%20%28II%29.png)
+
+![Shopping Cart](Screenshots/04-shopping-cart.png)
+
+![Order History](Screenshots/05-order-history.png)
+
+![Customer Profile](Screenshots/06-customer-profile.png)
+
+### Seller Dashboard
+
+![Seller Dashboard](Screenshots/07-seller-dashboard.png)
+
+![Seller Dashboard - Additional View](Screenshots/07-seller-dashboard%20%28II%29.png)
+
+![Seller Dashboard - Additional View](Screenshots/07-seller-dashboard%20%28III%29.png)
+
+### Product and Order Management
+
+![Product Management](Screenshots/08-product-management.png)
+
+![Product Management - Additional View](Screenshots/08-product-management%20%28II%29.png)
+
+![Order Management](Screenshots/09-order-management.png)
+
+![Order Management - Additional View](Screenshots/09-order-management%20%28II%29.png)
+
+![Sales Reports](Screenshots/10-sales-reports.png)
+
+![Customer Management](Screenshots/11-customer-management.png)
+
+### Additional Features
+
+![Admin Profile](Screenshots/12-admin-profile.png)
+
+![Category Browsing](Screenshots/13-category-browsing.png)
+
+![Search Functionality](Screenshots/14-seach-functionality.png)
+
+![Role Selection](Screenshots/15-role-select.png)
