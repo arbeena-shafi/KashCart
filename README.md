@@ -6,22 +6,24 @@ KashCart provides a customer-facing shopping interface and a dedicated seller da
 
 ## Project Overview
 
-KashCart allows customers to browse grocery products, search for items, manage their shopping cart, and place orders. Sellers can manage their products and inventory, process orders, monitor business activity, and access reports through a separate dashboard.
+KashCart allows customers to browse grocery products, search for items, manage their shopping carts, and place orders. Sellers can manage their products and inventory, process orders, monitor business activity, and access reports through a separate dashboard.
 
 The application was developed as an MCA academic project.
 
 ## Key Features
 
 ### Customer Module
+
 - Customer registration and login
 - Browse and search grocery products
 - View product categories and bestsellers
 - Add products to the shopping cart
 - Place orders and view order history
-- Manage customer profile
+- Manage customer profiles
 - Contact the administrator
 
 ### Seller Module
+
 - Seller registration and login
 - Product management
 - Inventory and stock management
@@ -32,6 +34,7 @@ The application was developed as an MCA academic project.
 - Support ticket management
 
 ### Backend and Additional Features
+
 - RESTful APIs using Express.js
 - Cookie-based session authentication
 - Role-based authorization for different user types
@@ -58,11 +61,11 @@ The application was developed as an MCA academic project.
 
 ## System Architecture
 
-The application consists of three main components:
+KashCart consists of three main components:
 
-1. **Customer Frontend:** Provides the grocery shopping experience.
-2. **Seller Frontend:** Provides product, inventory, order and business management features.
-3. **Backend Server and Database:** Handles API requests, authentication, business logic and data storage.
+1. **Customer Frontend:** Provides the grocery shopping experience, including product browsing, cart management and order placement.
+2. **Seller Frontend:** Provides product, inventory, order and business management functionality.
+3. **Backend Server and Database:** Handles API requests, authentication, authorization, business logic and data storage.
 
 ## Database
 
@@ -88,31 +91,32 @@ These tables support user management, product information, seller-specific produ
 ## Running the Project Locally
 
 ### Prerequisites
+
 - Node.js and npm
 - Visual Studio Code
 - Live Server extension (for serving the frontend)
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/arbeena-shafi/KashCart.git
 cd KashCart
 ```
 
-### 2. Install backend dependencies
+### 2. Install Backend Dependencies
 
 ```bash
 cd backend
 npm install
 ```
 
-### 3. Configure environment variables
+### 3. Configure Environment Variables
 
 Create a `.env` file inside the `backend` directory and configure the required environment variables, including the session secret and any email settings used by the application.
 
 Do not upload your actual `.env` file or credentials to GitHub.
 
-### 4. Start the backend
+### 4. Start the Backend
 
 ```bash
 npm start
@@ -122,15 +126,15 @@ The backend runs on:
 
 `http://localhost:5001`
 
-### 5. Open the frontend
+### 5. Open the Frontend
 
-Open the project folder in Visual Studio Code and use Live Server.
+Open the project folder in Visual Studio Code and use the Live Server extension to serve the frontend.
 
-Customer interface:
+**Customer Interface:**
 
 `http://127.0.0.1:5500/customer/html/index.html`
 
-Seller interface:
+**Seller Interface:**
 
 `http://127.0.0.1:5500/seller/html/login.html`
 
@@ -146,7 +150,7 @@ Seller interface:
 - Payment gateway integration
 - Real-time order notifications
 - Customer-seller messaging
-- Further UI improvements
+- Further user interface improvements
 - Cloud deployment
 
 ## Project Objective
