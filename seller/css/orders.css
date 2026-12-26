@@ -1,0 +1,236 @@
+/* Orders page styles */
+table.orders {
+  width: 100%;
+  table-layout: fixed;  /* evenly distribute columns */
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+table.orders thead th {
+  text-align: center;
+  font-weight: 600;
+  color: var(--muted);
+  padding: 14px 12px;
+  font-size: 13px;
+  border-bottom: 1px dashed rgba(15, 23, 42, 0.08);
+}
+
+table.orders tbody td {
+  padding: 14px 12px;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 14px;
+  color: var(--accent);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+  word-wrap: break-word;
+}
+
+/* Status badges */
+.badge.processing { background: #f59e0b; color: white; }
+.badge.delivered { background: #10b981; color: white; }
+.badge.available { background: var(--success); color: white; }
+.badge.out { background: var(--danger); color: white; }
+
+/* Actions styling */
+.orders .actions .icon-btn {
+  min-width: 36px;
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  background: rgba(15, 23, 42, 0.04);
+  transition: background 0.2s ease;
+}
+.orders .actions .icon-btn i {
+  font-size: 14px;
+  color: var(--accent);
+}
+.orders .actions .icon-btn:hover {
+  background: rgba(15, 23, 42, 0.1);
+}
+
+/* Order Modal styles */
+#orderModal .modal-card {
+  font-size: 14px;
+  padding: 24px;
+  line-height: 1.6;
+}
+
+/* Modal action buttons */
+#orderModal .modal-card .modal-footer button {
+  min-width: 90px;
+  padding: 8px 14px;
+  font-size: 13px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+#orderModal .modal-card .modal-footer button:hover {
+  transform: translateY(-1px);
+}
+
+/* Modal action buttons */
+#orderModal .btn-close {
+  background: #000000; /* Black */
+  color: white;
+}
+
+#orderModal .btn-mark {
+  background: #3f900c; /* Green */
+  color: white;
+}
+
+#orderModal .btn-ship {
+  background: #1877F2; /* Facebook Blue */
+  color: white;
+}
+
+#orderModal .btn-refund {
+  background: #e21f33; /* Red (Logout Red) */
+  color: white;
+}
+
+/* Optional: hover states for nicer UI */
+#orderModal .btn-close:hover {
+  background: #222222; /* Slightly lighter black */
+}
+
+#orderModal .btn-mark:hover {
+  background: #15803D; /* Darker green */
+}
+
+#orderModal .btn-ship:hover {
+  background: #1c70de; /* Darker Facebook Blue */
+}
+
+#orderModal .btn-refund:hover {
+  background: #e63244; /* Darker Red */
+}
+
+/* >>> paste at the end of orders.css (override other modal rules) <<< */
+#orderModal {
+  position: fixed !important;
+  inset: 0 !important;                /* top:0;right:0;bottom:0;left:0 */
+  display: none !important;
+  align-items: center !important;     /* vertical center */
+  justify-content: center !important; /* horizontal center */
+  background: rgba(0,0,0,0.45) !important;
+  z-index: 99999 !important;
+  padding: 20px !important;           /* keeps modal-card away from edges on small screens */
+}
+
+#orderModal.show {
+  display: flex !important;
+}
+
+#orderModal .modal-card {
+  max-width: 720px !important;
+  width: 100% !important;
+  max-height: 90vh !important;        /* prevent modal from extending beyond viewport */
+  overflow-y: auto !important;        /* scroll only inside modal */
+  margin: 0 auto !important;
+  position: relative !important;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.18) !important;
+}
+
+/* Payment badges */
+.badge.payment-cod { background: #10b981; color: white; }       /* Green */
+.badge.payment-upi { background: #6199f4; color: white; }       /* Blue */
+.badge.payment-card { background: #b28bf5; color: white; }      /* Purple */
+.badge.payment-netbanking { background: #f59e0b; color: white; }/* Amber */
+.badge.payment-wallet { background: #d97706; color: white; }    /* Dark orange */
+.badge.payment-other { background: #6b7280; color: white; }     /* Neutral gray */
+.badge.shipped { 
+  background: #3b82f6; /* blue */
+  color: white;
+}
+
+/* Make date filter consistent with selects */
+#filterDate {
+  padding: 9.5px 10px;
+  font-size: 14px;
+  color: var(--accent);
+  border: 1px solid rgba(15, 23, 42, 0.07);  /* same border style */
+  border-radius: 6px;                        /* same rounding */
+  background-color: white;                   /* match select bg */
+  outline: none;
+  margin-bottom: 0.8px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Focus state */
+#filterDate:focus {
+  border-color: #3b82f6;                     /* blue focus */
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+/* Ensure navbar search button shows hand cursor across pages */
+.admin-navbar .search button,
+#searchBtn {
+  cursor: pointer;
+}
+.admin-navbar .search button:hover {
+  filter: brightness(0.95);
+}
+
+/* Reserve space so the bottom icon doesn't overlap last nav item */
+.sidebar { padding-bottom: 72px; }
+
+/* Bottom decorative handle */
+.sidebar .decor-icon {
+  position: absolute;       /* take it out of document flow */
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  width: calc(100% - 40px); /* inset nicely inside the sidebar */
+  height: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 12px;
+
+  color: #e5e7eb;           /* light icon on dark sidebar */
+  cursor: default;          /* decorative (change to pointer if clickable) */
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.02);
+  transition: background .2s ease, border-color .2s ease, box-shadow .2s ease, transform .12s ease;
+  z-index: 1;               /* safely above sidebar content */
+}
+
+.sidebar .decor-icon i {
+  font-size: 16px;          /* the “two lines” icon size */
+  line-height: 1;
+}
+
+/* Subtle hover lift (keep it classy) */
+.sidebar .decor-icon:hover {
+  background: rgba(255,255,255,0.04);
+  border-color: rgba(255,255,255,0.16);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+  transform: translateX(-50%) translateY(-1px);
+}
+
+/* Active press */
+.sidebar .decor-icon:active {
+  transform: translateX(-50%) translateY(0);
+}
+
+#confirmLogout {
+  background-color: #dc2626;
+  color: #fff;
+  font-size: 14px;
+}
+
+#cancelLogout {
+  background-color: #fff;
+  color: #111;
+}
+
+button:disabled {
+  opacity: 0.9;
+  cursor: not-allowed;
+}

@@ -1,0 +1,166 @@
+/* Page-specific styles for reports.html — keep styling consistent with products.css variables */
+
+.reports-card {
+  padding: 20px;
+}
+
+/* Header actions (select + export) */
+.header-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.header-actions select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(15,23,42,0.06);
+  background: transparent;
+}
+
+/* Top metric cards grid */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 18px;
+}
+.card-stat {
+  background: var(--card);
+  border-radius: 10px;
+  padding: 14px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.stat-label { color: var(--muted); font-size: 13px; }
+.stat-value { font-size: 20px; font-weight: 700; color: var(--accent); }
+.stat-sub { font-size: 12px; color: var(--muted); }
+
+/* Charts layout */
+.charts-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.chart-card {
+  background: var(--card);
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: var(--shadow-sm);
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.chart-card h3 { margin: 0; font-size: 15px; color: var(--accent); }
+
+/* Chart canvases should fill available space */
+.chart-card canvas { flex: 1 1 auto; width: 100% !important; height: 220px !important; }
+
+/* Tables row */
+.tables-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.table-card {
+  background: var(--card);
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: var(--shadow-sm);
+}
+.table-card h3 { margin: 0 0 8px 0; font-size: 15px; color: var(--accent); }
+
+/* Reports table */
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.reports-table thead th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--muted);
+  padding: 10px 8px;
+  border-bottom: 1px dashed rgba(15,23,42,0.04);
+}
+.reports-table tbody td {
+  padding: 10px 8px;
+  border-bottom: 1px solid rgba(15,23,42,0.03);
+  color: var(--accent);
+}
+
+/* Responsive tweaks */
+@media (max-width: 980px) {
+  .cards-grid { grid-template-columns: repeat(2, 1fr); }
+  .charts-grid { grid-template-columns: 1fr; }
+  .tables-row { grid-template-columns: 1fr; }
+  .chart-card canvas { height: 200px !important; }
+}
+
+/* Ensure navbar search button shows hand cursor across pages */
+.admin-navbar .search button,
+#searchBtn {
+  cursor: pointer;
+}
+.admin-navbar .search button:hover {
+  filter: brightness(0.95);
+}
+
+/* Reserve space so the bottom icon doesn't overlap last nav item */
+.sidebar { padding-bottom: 72px; }
+
+/* Bottom decorative handle */
+.sidebar .decor-icon {
+  position: absolute;       /* take it out of document flow */
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  width: calc(100% - 40px); /* inset nicely inside the sidebar */
+  height: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 12px;
+
+  color: #e5e7eb;           /* light icon on dark sidebar */
+  cursor: default;          /* decorative (change to pointer if clickable) */
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.02);
+  transition: background .2s ease, border-color .2s ease, box-shadow .2s ease, transform .12s ease;
+  z-index: 1;               /* safely above sidebar content */
+}
+
+.sidebar .decor-icon i {
+  font-size: 16px;          /* the “two lines” icon size */
+  line-height: 1;
+}
+
+/* Subtle hover lift (keep it classy) */
+.sidebar .decor-icon:hover {
+  background: rgba(255,255,255,0.04);
+  border-color: rgba(255,255,255,0.16);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+  transform: translateX(-50%) translateY(-1px);
+}
+
+/* Active press */
+.sidebar .decor-icon:active {
+  transform: translateX(-50%) translateY(0);
+}
+
+#confirmLogout {
+  background-color: #dc2626;
+  color: #fff;
+  font-size: 14px;
+}
+
+#cancelLogout {
+  background-color: #fff;
+  color: #111;
+}

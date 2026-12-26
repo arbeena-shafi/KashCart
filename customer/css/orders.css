@@ -1,0 +1,337 @@
+/* Small page-specific styles */
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.orders-container{
+  font-size: 12px;
+}
+
+#clear-orders{
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+.checkout-btn view-btn {
+  padding: 4px 10px;
+  font-size: 7px;
+}
+
+
+body {
+display: flex;
+flex-direction: column;
+}
+
+main {
+ flex: 1;
+}
+
+.orders-container {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.orders-card {
+  width: 100%;
+  max-width: 1000px;   /* increase this number to make it wider (try 1200px or even 1400px) */
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+.orders-card {
+  width: 100%;
+  max-width: 1200px;   /* increase this number to make it wider (try 1200px or even 1400px) */
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+.orders-header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:12px;
+}
+
+#clear-orders {
+  background-color: #c41515; /* change background */
+  color: white;             /* text color */
+  padding: 7px 10px;       /* add some padding */
+  border: none;             /* remove border */
+  border-radius: 4px;       /* rounded corners */
+  cursor: pointer;          /* pointer on hover */
+  margin-left: 50px;
+}
+
+.orders-list { margin-top:10px; }
+.order-row {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px 8px;
+  border-bottom:1px solid #f1f1f1;
+}
+.order-meta { display:flex; gap:12px; align-items:center; }
+.order-id { font-weight:700; color:#222; }
+.order-date { color:#666; font-size:0.95rem; }
+.order-status { padding:6px 10px; border-radius:20px; font-weight:700; font-size:0.85rem; }
+.status-paid { background:#e8f7ea; color:#2e7d32; }
+.status-pending { background:#fff7e6; color:#b36b00; }
+.status-failed { background:#fdecea; color:#c0392b; }
+.order-actions button { margin-left:8px; }
+.muted { color:#666; font-size:0.95rem; }
+
+@media (max-width:720px) {
+  .order-row { flex-direction:column; align-items:flex-start; gap:8px; }
+  .order-actions { width:100%; display:flex; justify-content:flex-end; }
+}
+
+/* Make the small "View" button slimmer and neater */
+.orders-list .order-actions .view-btn {
+  padding: 6px 10px;        /* smaller padding */
+  font-size: 0.88rem;       /* slightly smaller text */
+  line-height: 1;           /* remove extra height */
+  min-width: auto;          /* don't force a big width */
+  height: auto;
+  border-radius: 6px;       /* slightly rounded */
+  box-shadow: none;         /* optional: remove heavy shadow if any */
+}
+
+/* Make the date and meta text smaller and more muted */
+.orders-list .order-meta .order-date {
+  font-size: 0.82rem;
+  color: #777;              /* slightly darker than .muted for readability */
+  margin-bottom: 2px;
+}
+
+.orders-list .order-meta .muted {
+  font-size: 0.82rem;
+  color: #777;
+}
+
+/* Make the status badge compact */
+.orders-list .order-status {
+  font-size: 0.82rem;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+
+/* Slightly tighten spacing for each order row */
+.orders-list .order-row {
+  padding: 10px 12px;
+  gap: 10px;
+}
+
+/* If your .checkout-btn sets large padding globally, this ensures view-btn overrides it */
+.orders-list .order-actions .view-btn.checkout-btn {
+  padding: 6px 10px !important;
+  font-size: 0.88rem !important;
+}
+
+/* spacing between rows */
+.order-row {
+  margin-bottom: 14px;   /* space between rows */
+  padding: 12px 0;       /* breathing space inside */
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* view icon button (receipt style) */
+.view-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 8px;
+  border: none;
+  background: #fff;     /* white */
+  color: #333;       /* dark gray */
+  font-size: 18px !important;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  transition: transform .06s ease, box-shadow .08s ease;
+}
+.view-icon-btn i { line-height: 1; }
+
+/* hover / focus */
+.view-icon-btn:hover,
+.view-icon-btn:focus {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  outline: none;
+}
+
+/* responsive tweak */
+@media (max-width: 520px) {
+  .view-icon-btn { width: 40px; height: 34px; font-size: 15px; }
+}
+
+/* place into your customer CSS, e.g. customer/css/orders.css */
+#orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  /* grow allowed, center with comfortable width */
+  width: 100%;
+  max-width: 1200px;    /* increase as desired (1200px is roomy) */
+  margin: 18px auto;    /* center page but wider */
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+/* Each order row becomes a full-width card */
+.order-row {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex !important;          /* override inline if needed */
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 18px !important;
+  padding: 14px 18px;
+  border-radius: 10px;
+  background: #fff;                  /* page background - choose color */
+  border: 1px solid #eee;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+}
+
+/* Left metadata group: make it take more horizontal room */
+.order-row > .order-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0; /* allow flex children to shrink properly */
+  flex: 1 1 auto; /* allow it to expand */
+}
+
+/* Right side (status + price + actions) */
+.order-row > div[style*="display:flex"][style*="align-items:center"] {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex: 0 0 auto;
+}
+
+/* Price prominence */
+.order-row .price {
+  font-weight: 700;
+  color: #111; /* you can change this */
+  white-space: nowrap;
+}
+
+/* Badge styles (status-paid / status-pending / status-failed) */
+.order-status {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 13px;
+}
+.status-paid { background: #ecfdf5; color: #065f46; border: 1px solid rgba(6,95,70,0.08); }
+.status-pending { background: #fefce8; color: #92400e; border: 1px solid rgba(146,64,14,0.06); }
+.status-failed { background: #fff1f2; color: #991b1b; border: 1px solid rgba(153,27,27,0.06); }
+
+/* Make the view button a bit larger and clearer */
+.order-actions .view-icon-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #eee;
+  background: #fafafa;
+}
+
+@media (max-width: 1024px) {
+  .orders-card { max-width: 900px; padding: 18px; }
+  #orders-list .order-row { padding: 10px 12px; gap: 12px; }
+}
+
+@media (max-width: 720px) {
+  .orders-container { padding: 12px; }
+  .orders-card { max-width: 100%; padding: 14px; border-radius: 8px; }
+
+  /* stack the row content vertically on small screens */
+  #orders-list .order-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  /* make metadata and actions wrap sensibly */
+  #orders-list .order-row .order-meta {
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  #orders-list .order-row > div[style*="display:flex"] {
+    justify-content: space-between;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .order-status,
+  .price,
+  .order-actions {
+    white-space: nowrap;
+    flex: 0 0 auto;
+  }
+}
+
+/* Generic badge */
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  margin-right: 4px;
+  color: white;
+}
+
+/* ---- Payment method badges ---- */
+.badge.payment-cod {
+  background: #f59e0b; /* amber */
+}
+.badge.payment-upi {
+  background: #2563eb; /* blue */
+}
+.badge.payment-card {
+  background: #9333ea; /* purple */
+}
+.badge.payment-other {
+  background: #6b7280; /* gray */
+}
+
+/* ---- Order status badges ---- */
+.badge.status-placed {
+  background: #3b82f6; /* blue */
+}
+.badge.status-processing {
+  background: #f59e0b; /* amber */
+}
+.badge.status-shipped {
+  background: #6366f1; /* indigo */
+}
+.badge.status-delivered {
+  background: #3f900c; /* green */
+}
+.badge.status-cancelled {
+  background: #ef4444; /* red */
+}
+.badge.status-refunded {
+  background: #e21f33; /* rose */
+}
+.badge.status-failed {
+  background: #6b7280; /* gray */
+}

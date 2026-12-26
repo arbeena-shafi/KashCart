@@ -1,0 +1,33 @@
+{
+  "profile": {
+    "name": "user123",
+    "email": "user@example.com",
+    "phone": "9906526725",
+    "avatarUrl": "http://127.0.0.1:5001/images/uploads/1775653677982-admin-avatar.avif",
+    "joinedDate": "2025-09-04T12:00:00.000Z"
+  },
+  "store": {
+    "name": "FreshMart Grocery",
+    "description": "Best local produce",
+    "deliveryZones": "560001, 560002",
+    "openTime": "08:00",
+    "closeTime": "20:00"
+  },
+  "payment": {
+    "bankName": "HDFC",
+    "accountNumber": "XXXX-1234",
+    "methods": [
+      "COD",
+      "Card"
+    ]
+  },
+  "delivery": {
+    "minOrder": 200,
+    "charge": 25,
+    "freeThreshold": 1000
+  },
+  "updatedAt": "2026-04-08T13:07:57.991Z",
+  "security": {
+    "twoFactorEnabled": true
+  }
+}

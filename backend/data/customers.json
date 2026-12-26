@@ -1,0 +1,24 @@
+[
+  {
+    "buyerId": "123",
+    "name": "",
+    "email": "",
+    "phone": "",
+    "totalOrders": 0,
+    "totalSpent": 0,
+    "status": "Blocked",
+    "createdAt": "2025-09-23T06:38:19.117Z",
+    "updatedAt": "2025-09-23T12:52:24.938Z"
+  },
+  {
+    "buyerId": "6",
+    "name": "",
+    "email": "",
+    "phone": "",
+    "totalOrders": 0,
+    "totalSpent": 0,
+    "status": "Active",
+    "createdAt": "2025-09-25T05:12:06.000Z",
+    "updatedAt": "2026-03-26T11:18:29.529Z"
+  }
+]

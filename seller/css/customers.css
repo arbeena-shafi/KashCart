@@ -1,0 +1,193 @@
+    /* Ensures all modal buttons same size (kept small and consistent) */
+    .modal .btn {
+      min-width: 110px;
+      padding: 8px 14px;
+      text-align: center;
+    }
+    .modal .btn.secondary {
+      background: #f3f4f6;
+      border: 1px solid #d1d5db;
+      color: #374151;
+    }
+    .modal .btn.secondary:hover {
+      background: #e5e7eb;
+    }
+
+    /* Small tweak so the customers table uses the same layout rules as orders */
+    table.customers {
+      width: 100%;
+      table-layout: fixed;
+      border-collapse: collapse;
+      margin-top: 8px;
+      min-width: 760px;
+    }
+    table.customers thead th,
+    table.customers tbody td {
+      padding: 12px 10px;
+      text-align: center;
+      vertical-align: middle;
+      word-wrap: break-word;
+    }
+    /* keep action icons look consistent */
+    table.customers .actions .icon-btn { min-width:36px; min-height:36px; display:inline-flex; align-items:center; justify-content:center; }
+    table.customers .actions .icon-btn i { font-size:14px; color:var(--accent); }
+
+    /* Style adjustments for Customers Modal only */
+    #customerModal .modal-card {
+      font-size: 14px;   /* decrease font size a bit */
+      padding: 24px;     /* increase padding inside the modal */
+      line-height: 1.5;  /* makes text more readable */
+    }
+
+    /* Modal buttons: Close (green) and Block (red) */
+    .modal .btn.close-btn {
+      background: #111;  /* black */
+      color: white;
+      border: none;
+    }
+    .modal .btn.close-btn:hover {
+      background: #333;  /* lighter black */
+    }
+
+    .modal .btn.block-btn {
+      background: #dc2626;  /* red */
+      color: white;
+      border: none;
+    }
+    .modal .btn.block-btn:hover {
+      background: #ef4444;  /* darker red */
+    }
+
+    /* Make Actions cell contents perfectly centered */
+    table.customers td .actions {
+      display: flex;
+      justify-content: center; /* center horizontally */
+      align-items: center;     /* center vertically */
+    }
+
+    #toast {
+      visibility: hidden;
+      min-width: 220px;
+      background: #333;
+      color: #fff;
+      text-align: center;
+      border-radius: 5px;
+      padding: 12px;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 1000;
+      opacity: 0;
+      transition: opacity 0.5s, visibility 0.5s;
+      font-size: 14px;
+    }
+    
+    #toast.show {
+      visibility: visible;
+      opacity: 1;
+    }
+
+.unblock-btn {
+  background-color: #16a34a; /* Tailwind green-600 */
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+.unblock-btn:hover {
+  background-color: #15803d; /* darker green */
+}
+
+/* customers table: thumbnail + text layout */
+.cust-row { display:flex; align-items:center; gap:12px; }
+.cust-row .thumb { flex: 0 0 48px; width:48px; height:48px; border-radius:8px; overflow:hidden; }
+.cust-row .thumb img { width:100%; height:100%; object-fit:cover; display:block; }
+
+.cust-row .cust-info { flex: 1 1 auto; min-width: 0; display:flex; flex-direction:column; justify-content:center; }
+.cust-row .cust-name { font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.cust-row .cust-info .muted { font-size:12px; color:#6b7280; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+
+/* optional: ensure table cells have vertical center alignment */
+#customersTbody td { vertical-align: middle; }
+
+/* responsive: a little smaller thumbnail on very small screens */
+@media (max-width:520px) {
+  .cust-row .thumb { flex:0 0 40px; width:40px; height:40px; }
+  .cust-row .cust-name, .cust-row .cust-info .muted { max-width: 140px; }
+}
+
+/* Email cell: smaller font, single line, ellipsis if too long */
+.cust-email span {
+  font-size: 13px;       /* smaller than default */
+  white-space: nowrap;   /* force single line */
+  overflow: hidden;      /* hide overflow */
+  text-overflow: ellipsis; /* add ... if too long */
+  display: inline-block;
+  max-width: 180px;      /* adjust depending on table width */
+  vertical-align: middle;
+}
+/* Ensure navbar search button shows hand cursor across pages */
+.admin-navbar .search button,
+#searchBtn {
+  cursor: pointer;
+}
+.admin-navbar .search button:hover {
+  filter: brightness(0.95);
+}
+
+/* Reserve space so the bottom icon doesn't overlap last nav item */
+.sidebar { padding-bottom: 72px; }
+
+/* Bottom decorative handle */
+.sidebar .decor-icon {
+  position: absolute;       /* take it out of document flow */
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  width: calc(100% - 40px); /* inset nicely inside the sidebar */
+  height: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 12px;
+
+  color: #e5e7eb;           /* light icon on dark sidebar */
+  cursor: default;          /* decorative (change to pointer if clickable) */
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.02);
+  transition: background .2s ease, border-color .2s ease, box-shadow .2s ease, transform .12s ease;
+  z-index: 1;               /* safely above sidebar content */
+}
+
+.sidebar .decor-icon i {
+  font-size: 16px;          /* the “two lines” icon size */
+  line-height: 1;
+}
+
+/* Subtle hover lift (keep it classy) */
+.sidebar .decor-icon:hover {
+  background: rgba(255,255,255,0.04);
+  border-color: rgba(255,255,255,0.16);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+  transform: translateX(-50%) translateY(-1px);
+}
+
+/* Active press */
+.sidebar .decor-icon:active {
+  transform: translateX(-50%) translateY(0);
+}
+
+#confirmLogout {
+  background-color: #dc2626;
+  color: #fff;
+  font-size: 14px;
+}
+
+#cancelLogout {
+  background-color: #fff;
+  color: #111;
+}

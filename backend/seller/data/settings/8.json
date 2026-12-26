@@ -1,0 +1,31 @@
+{
+  "profile": {
+    "name": "Sehran Qadir",
+    "email": "sehranqadir@gmail.com",
+    "phone": "+91 9906524677",
+    "avatarUrl": "http://127.0.0.1:5001/images/uploads/1775744212767-admin-avatar.avif",
+    "joinedDate": "2025-09-09T12:44:15.383Z"
+  },
+  "store": {
+    "name": "My Store",
+    "description": "",
+    "deliveryZones": "",
+    "openTime": "08:00",
+    "closeTime": "20:00"
+  },
+  "payment": {
+    "bankName": "",
+    "accountNumber": "",
+    "methods": [
+      "COD",
+      "Card",
+      "UPI"
+    ]
+  },
+  "delivery": {
+    "minOrder": 200,
+    "charge": 30,
+    "freeThreshold": 1000
+  },
+  "updatedAt": "2026-04-09T14:16:52.771Z"
+}

@@ -1,0 +1,2247 @@
+[
+  {
+    "id": "p-1759843088297-598",
+    "name": "JSON Route Test",
+    "description": "via JSON",
+    "category": "fruits",
+    "unit": "kg",
+    "price": 123,
+    "stock": 5,
+    "status": "available",
+    "image_url": null,
+    "created_at": "2025-10-07T13:18:08.297Z",
+    "updated_at": "2025-10-07T13:18:08.297Z",
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 123,
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p-1759843081953-314",
+    "name": "CLI Multer Test",
+    "description": "created via multipart",
+    "category": "fruits",
+    "unit": "kg",
+    "price": 77,
+    "stock": 2,
+    "status": "available",
+    "image_url": null,
+    "created_at": "2025-10-07T13:18:01.953Z",
+    "updated_at": "2025-10-07T13:18:01.953Z",
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 77,
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "id": "p-1759842263611-301",
+    "name": "JSON Path Product",
+    "description": "via JSON",
+    "category": "fruits",
+    "unit": "kg",
+    "price": 123,
+    "stock": 5,
+    "status": "available",
+    "image_url": null,
+    "created_at": "2025-10-07T13:04:23.611Z",
+    "updated_at": "2025-10-07T13:04:23.611Z",
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 123,
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p-1759253111562-255",
+    "name": "testing if activity will add this in admin",
+    "description": "testing what will happen",
+    "category": "babycare",
+    "unit": "kg",
+    "price": 70,
+    "stock": 1,
+    "status": "available",
+    "image_url": null,
+    "created_at": "2025-09-30T17:25:11.562Z",
+    "updated_at": "2025-09-30T17:25:11.562Z",
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 70,
+        "stock": 1
+      }
+    ]
+  },
+  {
+    "id": "p-1758955048254-5",
+    "name": "Test Apples",
+    "description": "Red apples test batch",
+    "category": "fruits",
+    "unit": "kg",
+    "price": 120,
+    "stock": 8,
+    "status": "available",
+    "image_url": null,
+    "created_at": "2025-09-27T06:37:28.254Z",
+    "updated_at": "2025-09-30T09:12:42.122Z",
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 321,
+        "stock": 8
+      }
+    ]
+  },
+  {
+    "id": "p-1758889430347-32",
+    "name": "Fresh Milk",
+    "description": "really fresh milk",
+    "category": "dairy",
+    "unit": "",
+    "price": null,
+    "stock": 0,
+    "status": "out",
+    "image_url": null,
+    "created_at": "2025-09-26T12:23:50.347Z",
+    "updated_at": "2025-09-30T09:03:35.805Z",
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "stock": 0,
+        "price": 789
+      }
+    ]
+  },
+  {
+    "id": "p-1758603484886-413",
+    "name": "Mustard Oil",
+    "description": "",
+    "category": "masala",
+    "unit": "",
+    "price": null,
+    "stock": 4,
+    "status": "available",
+    "image_url": null,
+    "created_at": "2025-09-23T04:58:04.886Z",
+    "updated_at": "2025-09-26T12:20:49.581Z",
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "stock": 4,
+        "price": 1350
+      }
+    ]
+  },
+  {
+    "id": "p-1758197568355-131",
+    "name": "testing",
+    "description": "testing",
+    "category": "dairy",
+    "unit": "kg",
+    "price": 50,
+    "stock": 3,
+    "status": "available",
+    "image": null,
+    "image_url": null,
+    "created_at": "2025-09-18T12:12:48.355Z",
+    "updated_at": "2025-09-26T12:21:02.313Z",
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 50,
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "id": "p-1758025002821-68",
+    "name": "MAP TEST",
+    "description": "map test",
+    "category": "fruits",
+    "unit": "",
+    "price": 10,
+    "stock": 4,
+    "status": "available",
+    "image": null,
+    "image_url": null,
+    "created_at": "2025-09-16T12:16:42.822Z",
+    "updated_at": "2025-09-26T12:22:51.130Z",
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 10,
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p-1758024968800-813",
+    "name": "MAP TEST",
+    "description": "map test",
+    "category": "fruits",
+    "unit": "",
+    "price": 10,
+    "stock": 2,
+    "status": "available",
+    "image": null,
+    "image_url": null,
+    "created_at": "2025-09-16T12:16:08.800Z",
+    "updated_at": "2025-09-26T12:21:24.979Z",
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 10,
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "id": "p-1758014677101-830",
+    "name": "QA created via curl",
+    "description": "curl test",
+    "category": "fruits",
+    "unit": "kg",
+    "price": 50,
+    "stock": 0,
+    "status": "out",
+    "image": null,
+    "image_url": null,
+    "created_at": "2025-09-16T09:24:37.101Z",
+    "updated_at": "2025-09-26T12:21:50.701Z",
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 50,
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "name": "Fresh Milk - 1L",
+    "description": "Pure and fresh cow milk, rich in calcium and vitamins.",
+    "image": "/images/category_images/milk.png",
+    "category": "dairy",
+    "unit": "",
+    "price": 120,
+    "stock": 0,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 120,
+        "stock": 0
+      },
+      {
+        "sellerId": "3",
+        "sellerName": "Local Grocery",
+        "price": 125,
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Cheddar Cheese - 200g",
+    "description": "Creamy cheddar cheese, perfect for sandwiches & pasta.",
+    "image": "/images/category_images/cheese.png",
+    "category": "dairy",
+    "unit": "",
+    "price": 120,
+    "stock": 2,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 120,
+        "stock": 2
+      },
+      {
+        "sellerId": "3",
+        "sellerName": "Local Grocery",
+        "price": 125,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Paneer - 250g",
+    "description": "Fresh and soft paneer, ideal for Indian dishes.",
+    "image": "/images/category_images/paneer.png",
+    "category": "dairy",
+    "unit": "",
+    "price": 150,
+    "stock": 4,
+    "status": "available",
+    "image_url": null,
+    "created_at": null,
+    "updated_at": "2025-09-23T05:12:15.389Z",
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 150,
+        "stock": 4
+      },
+      {
+        "sellerId": "4",
+        "sellerName": "Grocery Hub",
+        "price": 155,
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Fresh Yogurt - 500g",
+    "description": "Thick and creamy yogurt, made from pure cow milk.",
+    "image": "/images/category_images/yogurt.png",
+    "category": "dairy",
+    "unit": "",
+    "price": 60,
+    "stock": 12,
+    "status": "available",
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 60,
+        "stock": 2
+      },
+      {
+        "sellerId": "5",
+        "sellerName": "Organic Farm",
+        "price": 65,
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Salted Butter - 200g",
+    "description": "Smooth and rich salted butter, ideal for baking & cooking.",
+    "image": "/images/category_images/butter.png",
+    "category": "dairy",
+    "unit": "",
+    "price": 95,
+    "stock": 5,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 95,
+        "stock": 3
+      },
+      {
+        "sellerId": "6",
+        "sellerName": "Dairy Delight",
+        "price": 100,
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Eggs - Dozen",
+    "description": "Fresh farm eggs, rich in protein and nutrients.",
+    "image": "/images/category_images/eggs.png",
+    "category": "dairy",
+    "unit": "",
+    "price": 120,
+    "stock": 15,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 120,
+        "stock": 3
+      },
+      {
+        "sellerId": "3",
+        "sellerName": "Local Grocery",
+        "price": 125,
+        "stock": 12
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Baby Diapers - Pack of 40",
+    "description": "Soft and absorbent diapers for maximum comfort.",
+    "image": "/images/category_images/diapers.png",
+    "category": "babycare",
+    "unit": "",
+    "price": 550,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 550,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 560,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": "p-11",
+    "name": "Gentle Baby Shampoo - 200ml",
+    "description": "Tear-free formula with natural extracts for soft hair.",
+    "image": "/images/category_images/baby-shampoo.png",
+    "category": "babycare",
+    "unit": "",
+    "price": 180,
+    "stock": 0,
+    "status": "out",
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Baby Store",
+        "price": 180,
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Infant Milk Powder - 500g",
+    "description": "Nutritious formula for healthy baby growth.",
+    "image": "/images/category_images/baby-milk-powder.png",
+    "category": "Baby Care",
+    "unit": "pack",
+    "price": 170,
+    "stock": 68,
+    "status": "available",
+    "image_url": null,
+    "created_at": null,
+    "updated_at": "2025-09-15T12:28:54.629Z",
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 450,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 455,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Moisturizing Cream - 200ml",
+    "description": "Keeps baby's skin soft and hydrated all day.",
+    "image": "/images/category_images/baby-cream.png",
+    "category": "babycare",
+    "unit": "",
+    "price": 220,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 220,
+        "stock": null
+      },
+      {
+        "sellerId": "12",
+        "sellerName": "Local Pharmacy",
+        "price": 225,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Baby Wipes - 80 Sheets",
+    "description": "Gentle, alcohol-free wipes for everyday use.",
+    "image": "/images/category_images/baby-wipes.png",
+    "category": "babycare",
+    "unit": "",
+    "price": 120,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 120,
+        "stock": null
+      },
+      {
+        "sellerId": "12",
+        "sellerName": "Local Pharmacy",
+        "price": 125,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Natural Baby Soap - 100g",
+    "description": "Mild and safe soap for delicate baby skin.",
+    "image": "/images/category_images/baby-soap.png",
+    "category": "babycare",
+    "unit": "",
+    "price": 90,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 90,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 95,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Fresh White Bread - 400g",
+    "description": "Soft, freshly baked loaf — perfect for sandwiches and toast.",
+    "image": "/images/category_images/whitebread.png",
+    "category": "bakery",
+    "unit": "",
+    "price": 40,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 40,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 42,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Glazed Donut (Pack of 3)",
+    "description": "Sweet glazed donuts with a soft, fluffy texture.",
+    "image": "/images/category_images/donuts.png",
+    "category": "bakery",
+    "unit": "",
+    "price": 80,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 80,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 85,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Chocolate Muffin",
+    "description": "Rich chocolate muffin with soft, gooey centre.",
+    "image": "/images/category_images/muffin.png",
+    "category": "bakery",
+    "unit": "",
+    "price": 50,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 50,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 55,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Vanilla Sponge Cake - 1kg",
+    "description": "Light and moist vanilla cake, great for celebrations.",
+    "image": "/images/category_images/vanillacake.png",
+    "category": "bakery",
+    "unit": "",
+    "price": 350,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 350,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 360,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Fruit Pastry",
+    "description": "Crispy pastry filled with seasonal fruit and cream.",
+    "image": "/images/category_images/fruitypastry.png",
+    "category": "bakery",
+    "unit": "",
+    "price": 70,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 70,
+        "stock": null
+      },
+      {
+        "sellerId": "11",
+        "sellerName": "Organic Kids",
+        "price": 75,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Buttery Croissant",
+    "description": "Flaky, buttery croissant — ideal with morning coffee.",
+    "image": "/images/category_images/crossaint.png",
+    "category": "bakery",
+    "unit": "",
+    "price": 60,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 60,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 65,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Cornflakes - 500g",
+    "description": "Crispy cornflakes to start your day — serve with milk and fruit.",
+    "image": "/images/category_images/cereal.png",
+    "category": "breakfast",
+    "unit": "",
+    "price": 120,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 120,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 125,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Rolled Oats - 1kg",
+    "description": "Wholegrain oats for porridge, overnight oats or baking.",
+    "image": "/images/category_images/oats.png",
+    "category": "breakfast",
+    "unit": "",
+    "price": 180,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 180,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 185,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Instant Noodles (Pack) - 5 pcs",
+    "description": "Quick and tasty instant noodles for busy mornings or snacks.",
+    "image": "/images/category_images/noodles.png",
+    "category": "breakfast",
+    "unit": "",
+    "price": 60,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 60,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 62,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Peanut Butter - 350g",
+    "description": "Smooth peanut butter — great on toast and for shakes.",
+    "image": "/images/category_images/peanutbutter.png",
+    "category": "breakfast",
+    "unit": "",
+    "price": 220,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "11",
+        "sellerName": "Organic Kids",
+        "price": 220,
+        "stock": null
+      },
+      {
+        "sellerId": "15",
+        "sellerName": "NutriMart",
+        "price": 225,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Sliced White Bread - 400g",
+    "description": "Soft sliced bread — perfect for toast and sandwiches.",
+    "image": "/images/category_images/whitebread.png",
+    "category": "breakfast",
+    "unit": "",
+    "price": 40,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "12",
+        "sellerName": "BakeHouse",
+        "price": 40,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 42,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Tea Bags - 100 pcs",
+    "description": "Aromatic tea bags for a comforting cup with breakfast.",
+    "image": "/images/category_images/teabags.png",
+    "category": "breakfast",
+    "unit": "",
+    "price": 90,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "13",
+        "sellerName": "ChocoDelight",
+        "price": 90,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 95,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Dishwashing Liquid - 500ml",
+    "description": "Removes grease and tough stains while being gentle on hands.",
+    "image": "/images/category_images/dish-washer.png",
+    "category": "cleaningessentials",
+    "unit": "",
+    "price": 85,
+    "stock": 5,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 85,
+        "stock": 5
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 88,
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Laundry Detergent - 1kg",
+    "description": "Powerful stain removal for bright and fresh clothes.",
+    "image": "/images/category_images/detergent.png",
+    "category": "cleaningessentials",
+    "unit": "",
+    "price": 150,
+    "stock": 0,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "17",
+        "sellerName": "Fresh & Bright",
+        "price": 150,
+        "stock": 0
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 155,
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Toilet Cleaner - 500ml",
+    "description": "Kills 99.9% of germs and leaves a refreshing fragrance.",
+    "image": "/images/category_images/toilet-cleaner.png",
+    "category": "cleaningessentials",
+    "unit": "",
+    "price": 95,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "18",
+        "sellerName": "CleanCo",
+        "price": 95,
+        "stock": null
+      },
+      {
+        "sellerId": "11",
+        "sellerName": "Organic Kids",
+        "price": 98,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Floor Cleaner - 1 litre",
+    "description": "Cleans and disinfects floors with a pleasant scent.",
+    "image": "/images/category_images/floor-cleaner.png",
+    "category": "cleaningessentials",
+    "unit": "",
+    "price": 120,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 120,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 125,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Kitchen Surface Cleaner - 500ml",
+    "description": "Removes oil and stains from kitchen counters and appliances.",
+    "image": "/images/category_images/kitchen-cleaner.png",
+    "category": "cleaningessentials",
+    "unit": "",
+    "price": 110,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 110,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 115,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Liquid Handwash - 250ml",
+    "description": "Gentle on skin, tough on germs with moisturizing formula.",
+    "image": "/images/category_images/handwash.png",
+    "category": "cleaningessentials",
+    "unit": "",
+    "price": 60,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 60,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 65,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": "p-34",
+    "name": "Fresh Apples - 1kg",
+    "description": "Crisp and juicy apples, rich in fiber and vitamins.",
+    "image": "/images/category_images/apples.png",
+    "category": "fruits",
+    "unit": "",
+    "price": 150,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 150,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 155,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Bananas - 1 dozen",
+    "description": "Sweet and ripe bananas, perfect for snacks and shakes.",
+    "image": "/images/category_images/banana.png",
+    "category": "fruits",
+    "unit": "",
+    "price": 60,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 60,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 62,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Oranges - 1kg",
+    "description": "Juicy oranges packed with vitamin C and freshness.",
+    "image": "/images/category_images/oranges.png",
+    "category": "fruits",
+    "unit": "",
+    "price": 120,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 120,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 125,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Fresh Tomatoes - 1kg",
+    "description": "Bright red tomatoes, perfect for cooking and salads.",
+    "image": "/images/category_images/tomatoes.png",
+    "category": "fruits",
+    "unit": "",
+    "price": 40,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 40,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 42,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Potatoes - 1kg",
+    "description": "Farm-fresh potatoes, ideal for a variety of dishes.",
+    "image": "/images/category_images/potatoes.png",
+    "category": "fruits",
+    "unit": "",
+    "price": 35,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 35,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 38,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Carrots - 1kg",
+    "description": "Crunchy and sweet carrots, rich in beta-carotene.",
+    "image": "/images/category_images/carrots.png",
+    "category": "fruits",
+    "unit": "",
+    "price": 50,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 50,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 52,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Fresh Orange Juice - 1L",
+    "description": "Refreshing orange juice packed with vitamin C.",
+    "image": "/images/category_images/orangejuice.png",
+    "category": "juices",
+    "unit": "",
+    "price": 120,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 120,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 125,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Mango Juice - 1L",
+    "description": "Sweet mango juice made from ripe Alphonso mangoes.",
+    "image": "/images/category_images/mangojuice.png",
+    "category": "juices",
+    "unit": "",
+    "price": 50,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "2",
+        "sellerName": "Seller 2",
+        "price": 50,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 55,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Apple Juice - 1L",
+    "description": "Pure apple juice with no added sugar or preservatives.",
+    "image": "/images/category_images/applejuice.png",
+    "category": "juices",
+    "unit": "",
+    "price": 130,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "24",
+        "sellerName": "Fresh Pressed",
+        "price": 130,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 135,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Coca Cola - 1.25L",
+    "description": "Classic Coca Cola for that refreshing fizzy taste.",
+    "image": "/images/category_images/cocacola.png",
+    "category": "juices",
+    "unit": "",
+    "price": 70,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "25",
+        "sellerName": "Cool Drinks Co.",
+        "price": 70,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 72,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Pepsi - 1.25L",
+    "description": "Bold and sweet Pepsi to quench your thirst.",
+    "image": "/images/category_images/pepsi.png",
+    "category": "juices",
+    "unit": "",
+    "price": 65,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "25",
+        "sellerName": "Cool Drinks Co.",
+        "price": 65,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 68,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Sprite - 1.25L",
+    "description": "Lemon-lime flavored soft drink with a crisp taste.",
+    "image": "/images/category_images/sprite.png",
+    "category": "juices",
+    "unit": "",
+    "price": 65,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "25",
+        "sellerName": "Cool Drinks Co.",
+        "price": 65,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 67,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Turmeric Powder - 500g",
+    "description": "Pure turmeric powder for flavor and health benefits.",
+    "image": "/images/category_images/turmeric.png",
+    "category": "masala",
+    "unit": "",
+    "price": 80,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "31",
+        "sellerName": "SpiceHub",
+        "price": 80,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 85,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Red Chilli Powder - 500g",
+    "description": "Hot and aromatic red chilli powder for spicy dishes.",
+    "image": "/images/category_images/red-chilli.png",
+    "category": "masala",
+    "unit": "",
+    "price": 150,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "31",
+        "sellerName": "SpiceHub",
+        "price": 150,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 155,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Garam Masala - 200g",
+    "description": "Aromatic blend of spices for rich flavor in curries.",
+    "image": "/images/category_images/garam-masala.png",
+    "category": "masala",
+    "unit": "",
+    "price": 90,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "32",
+        "sellerName": "Masala Bazaar",
+        "price": 90,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 95,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Mustard Oil - 1L",
+    "description": "Cold-pressed mustard oil, ideal for cooking and pickles.",
+    "image": "/images/category_images/mustard-oil.png",
+    "category": "masala",
+    "unit": "",
+    "price": 170,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "33",
+        "sellerName": "OilWorks",
+        "price": 170,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 175,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Sunflower Oil - 1L",
+    "description": "Light and healthy sunflower oil for everyday cooking.",
+    "image": "/images/category_images/sunflower-oil.png",
+    "category": "masala",
+    "unit": "",
+    "price": 160,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "33",
+        "sellerName": "OilWorks",
+        "price": 160,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 165,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Extra Virgin Olive Oil - 500ml",
+    "description": "Premium olive oil for salads, dressing, and light cooking.",
+    "image": "/images/category_images/olive-oil.png",
+    "category": "masala",
+    "unit": "",
+    "price": 400,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "34",
+        "sellerName": "Olive Grove",
+        "price": 400,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 410,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Gentle Face Wash - 100ml",
+    "description": "Mild cleanser that refreshes and brightens your skin.",
+    "image": "/images/category_images/facewash.png",
+    "category": "personalcare",
+    "unit": "",
+    "price": 150,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "41",
+        "sellerName": "GlowCare",
+        "price": 150,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 155,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Daily Moisturizer - 200ml",
+    "description": "Hydrating moisturizer for smooth, healthy skin.",
+    "image": "/images/category_images/moisturiser.png",
+    "category": "personalcare",
+    "unit": "",
+    "price": 250,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "41",
+        "sellerName": "GlowCare",
+        "price": 250,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 255,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Sunscreen Lotion SPF 50 - 100ml",
+    "description": "Protects skin from harmful UV rays while moisturizing.",
+    "image": "/images/category_images/sunscreen.png",
+    "category": "personalcare",
+    "unit": "",
+    "price": 300,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "42",
+        "sellerName": "SkinShield",
+        "price": 300,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 310,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Sunsilk Shampoo - 200ml",
+    "description": "Enriched with natural extracts for strong, healthy hair.",
+    "image": "/images/category_images/shampoo.png",
+    "category": "personalcare",
+    "unit": "",
+    "price": 180,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "43",
+        "sellerName": "HairCare Plus",
+        "price": 180,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 185,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Hair Conditioner - 200ml",
+    "description": "Nourishes hair, making it silky and smooth.",
+    "image": "/images/category_images/Conditioner.png",
+    "category": "personalcare",
+    "unit": "",
+    "price": 190,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "43",
+        "sellerName": "HairCare Plus",
+        "price": 190,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 195,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Coconut Hair Oil - 500ml",
+    "description": "Pure coconut oil to strengthen and condition hair.",
+    "image": "/images/category_images/coconutoil.png",
+    "category": "personalcare",
+    "unit": "",
+    "price": 220,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "44",
+        "sellerName": "NaturePure",
+        "price": 220,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 225,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Whole Wheat Atta - 5kg",
+    "description": "Freshly milled whole wheat flour for soft rotis and chapatis.",
+    "image": "/images/category_images/whole-wheat-atta.png",
+    "category": "rice",
+    "unit": "",
+    "price": 220,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "51",
+        "sellerName": "GrainHouse",
+        "price": 220,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 225,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Multigrain Atta - 5kg",
+    "description": "Blend of wheat, oats, barley, and more for extra nutrition.",
+    "image": "/images/category_images/multigrain_atta.png",
+    "category": "rice",
+    "unit": "",
+    "price": 280,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "51",
+        "sellerName": "GrainHouse",
+        "price": 280,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 285,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Basmati Rice - 5kg",
+    "description": "Long-grain premium basmati rice with rich aroma.",
+    "image": "/images/category_images/basmati-rice.png",
+    "category": "rice",
+    "unit": "",
+    "price": 650,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "52",
+        "sellerName": "Rice & More",
+        "price": 650,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 660,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Sona Masoori Rice - 5kg",
+    "description": "Light and aromatic rice perfect for daily meals.",
+    "image": "/images/category_images/sona-masoori-rice.png",
+    "category": "rice",
+    "unit": "",
+    "price": 500,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "52",
+        "sellerName": "Rice & More",
+        "price": 500,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 510,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Toor Dal - 1kg",
+    "description": "Protein-rich split pigeon peas for wholesome meals.",
+    "image": "/images/category_images/toor-dal.png",
+    "category": "rice",
+    "unit": "",
+    "price": 140,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "53",
+        "sellerName": "DalWorld",
+        "price": 140,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 145,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Moong Dal - 1kg",
+    "description": "Yellow split moong dal, light and easy to digest.",
+    "image": "/images/category_images/moong-dal.png",
+    "category": "rice",
+    "unit": "",
+    "price": 160,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "53",
+        "sellerName": "DalWorld",
+        "price": 160,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 165,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Tomato Ketchup - 1kg",
+    "description": "Rich and tangy tomato ketchup for all your snacks.",
+    "image": "/images/category_images/ketchup.png",
+    "category": "sauces",
+    "unit": "",
+    "price": 120,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "61",
+        "sellerName": "SauceMaster",
+        "price": 120,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 125,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Classic Mayonnaise - 500g",
+    "description": "Smooth and creamy mayonnaise for sandwiches and salads.",
+    "image": "/images/category_images/mayyonaise.png",
+    "category": "sauces",
+    "unit": "",
+    "price": 150,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "62",
+        "sellerName": "SpreadWorks",
+        "price": 150,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 155,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Mustard Sauce - 250g",
+    "description": "Tangy mustard sauce perfect for burgers and hotdogs.",
+    "image": "/images/category_images/yellow-mustard.png",
+    "category": "sauces",
+    "unit": "",
+    "price": 90,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "61",
+        "sellerName": "SauceMaster",
+        "price": 90,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 95,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Peanut Butter - 500g",
+    "description": "Creamy peanut butter loaded with protein and flavor.",
+    "image": "/images/category_images/peanutbutter.png",
+    "category": "sauces",
+    "unit": "",
+    "price": 250,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "62",
+        "sellerName": "SpreadWorks",
+        "price": 250,
+        "stock": null
+      },
+      {
+        "sellerId": "15",
+        "sellerName": "NutriMart",
+        "price": 255,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Chocolate Spread - 350g",
+    "description": "Rich chocolate spread with a hint of hazelnut.",
+    "image": "/images/category_images/chocolate-spread.png",
+    "category": "sauces",
+    "unit": "",
+    "price": 280,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "62",
+        "sellerName": "SpreadWorks",
+        "price": 280,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 285,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Hot Chili Sauce - 500ml",
+    "description": "Spicy chili sauce for an extra kick to your meals.",
+    "image": "/images/category_images/hot-sauce.png",
+    "category": "sauces",
+    "unit": "",
+    "price": 110,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "63",
+        "sellerName": "HeatWave Foods",
+        "price": 110,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 115,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Doritos - 150g",
+    "description": "Crispy salted potato chips for any time munching.",
+    "image": "/images/category_images/doritos.png",
+    "category": "snacks",
+    "unit": "",
+    "price": 50,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "71",
+        "sellerName": "SnackWorld",
+        "price": 50,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 52,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Milk Bikis - 100g",
+    "description": "Delicious vanilla cream-filled biscuits.",
+    "image": "/images/category_images/milkbikis.png",
+    "category": "snacks",
+    "unit": "",
+    "price": 30,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "72",
+        "sellerName": "BiscuitHouse",
+        "price": 30,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 32,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Dairy Milk Silk - 50g",
+    "description": "Smooth milk chocolate for your sweet cravings.",
+    "image": "/images/category_images/dairymilk.png",
+    "category": "snacks",
+    "unit": "",
+    "price": 40,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "73",
+        "sellerName": "ChocoWorld",
+        "price": 40,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 42,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Pringles Original - 100g",
+    "description": "Anytime snacks for movie nights.",
+    "image": "/images/category_images/pringles.png",
+    "category": "snacks",
+    "unit": "",
+    "price": 60,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "71",
+        "sellerName": "SnackWorld",
+        "price": 60,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 62,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Kinder Bueno - 200g",
+    "description": "Chocolate with sweet filling.",
+    "image": "/images/category_images/kinderbueno.png",
+    "category": "snacks",
+    "unit": "",
+    "price": 270,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "73",
+        "sellerName": "ChocoWorld",
+        "price": 270,
+        "stock": null
+      },
+      {
+        "sellerId": "9",
+        "sellerName": "SuperMart",
+        "price": 275,
+        "stock": null
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Masala Maggi - 70g",
+    "description": "Quick and tasty noodles ready in 2 minutes.",
+    "image": "/images/category_images/maggi.png",
+    "category": "snacks",
+    "unit": "",
+    "price": 25,
+    "stock": null,
+    "status": null,
+    "image_url": null,
+    "created_at": null,
+    "updated_at": null,
+    "sellers": [
+      {
+        "sellerId": "71",
+        "sellerName": "SnackWorld",
+        "price": 25,
+        "stock": null
+      },
+      {
+        "sellerId": "10",
+        "sellerName": "Daily Mart",
+        "price": 28,
+        "stock": null
+      }
+    ]
+  }
+]

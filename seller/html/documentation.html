@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Seller Documentation — KashCart</title>
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+
+  <!-- reuse dashboard/admin CSS for consistent look -->
+  <link rel="stylesheet" href="/seller/css/products.css">
+  <link rel="stylesheet" href="/seller/css/support.css">
+  <link rel="stylesheet" href="/seller/css/documentation.css" />
+
+  <link rel="stylesheet" href="../../customer/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body class="admin">
+    <!-- NAV (same as other pages) -->
+    <nav class="navbar admin-navbar">
+      <div class="logo">
+        <img src="/images/logo.jpg" alt="KashCart Logo" />
+      </div>
+  
+      <div class="nav-container">
+        <ul class="nav-links">
+          <li><a href="/customer/html/login.html">Store</a></li>
+          <li><a href="/seller/html/support.html">Support</a></li>
+
+  
+          <!-- Profile link -->
+          <li>
+            <a href="/seller/html/admin-profile.html" class="profile-link">
+              <img src="/images/admin-avatar.avif" alt="Profile" class="profile-avatar">
+            </a>
+          </li>
+  
+          <!-- Logout -->
+          <li>
+            <button id="logoutBtn" class="logout-btn">
+              <i class="fas fa-sign-out-alt"></i> Logout
+            </button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+  <main class="main-content container" style="padding-top:28px;">
+    <div class="card" style="padding:24px;">
+      <h1>Seller Documentation</h1>
+      <p class="muted">Short guides for sellers. Click any quick link (or use the list) to jump to that section.</p>
+
+      <!-- quick nav at top of doc page -->
+      <nav aria-label="Documentation quick links" style="margin-top:12px;">
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <a href="#admin-guide" class="muted quick-link small">Seller guide</a>
+          <a href="#add-products" class="muted quick-link small">Adding products</a>
+          <a href="#process-refunds" class="muted quick-link small">How to process refunds</a>
+          <a href="#user-management" class="muted quick-link small">User management</a>
+          <a href="#inventory-stock" class="muted quick-link small">Inventory & stock</a>
+          <a href="#generating-reports" class="muted quick-link small">Generating reports</a>
+          <a href="#account-security" class="muted quick-link small">Account & security</a>
+        </div>
+      </nav>
+
+      <hr style="margin:18px 0;" />
+
+      <!-- Sections: each has id and .doc-section for header offset -->
+      <section id="admin-guide" class="doc-section">
+        <h2>Seller guide — Overview</h2>
+        <p>This short guide helps new sellers understand the main screens and flow of KashCart. The main panels you'll use are: <strong>Dashboard</strong> (overview & quick stats), <strong>Products</strong> (add/edit products), <strong>Orders</strong> (view/process customer orders), <strong>Customers</strong> (customer list & details), and <strong>Reports</strong> (sales & export).</p>
+        <ol>
+          <li>Sign in with your seller account. If you cannot sign in, ask a super-admin to reset your password.</li>
+          <li>Use the sidebar to jump between sections: Dashboard, Products, Orders, Customers, Reports, Settings.</li>
+          <li>Perform actions from each page: Add product on Products, mark shipment on Orders, change stock on Products, export on Reports.</li>
+        </ol>
+        <p class="note">Tip: Keep your seller rights limited — create roles and give least privilege (see Account & security section).</p>
+      </section>
+
+      <section id="add-products" class="doc-section">
+        <h2>Adding products</h2>
+        <p>Follow these steps to add a product that looks good on store and works correctly in orders.</p>
+        <ol>
+          <li>Open <strong>Products → Add product</strong>.</li>
+          <li>Fill <strong>Title</strong> and concise <strong>Description</strong>.</li>
+          <li>Set <strong>Price</strong> and optionally <strong>Compare at price</strong>.</li>
+          <li>Upload images — recommended size square 1024×1024 (webp/avif preferred for performance). Add at least one main image.</li>
+          <li>If the product has variants (size, color), add <strong>Variants</strong> and set SKU and price for each variant.</li>
+          <li>Under Inventory, set SKU and initial quantity. Check “Track inventory” if you want automatic stock updates.</li>
+          <li>Save the product and click <strong>Preview</strong> to confirm visuals and price.</li>
+        </ol>
+        <p class="note">Tip: Use clear SKUs and short titles. If images are large, compress them before upload to avoid timeouts.</p>
+      </section>
+
+      <section id="process-refunds" class="doc-section">
+        <h2>How to process refunds</h2>
+        <p>Refunds should be handled carefully—confirm order, check payment method, and document reason. Steps below assume you have refund permission.</p>
+        <ol>
+          <li>Open <strong>Orders</strong> and locate the order to refund.</li>
+          <li>Check payment status. If payment was successful, proceed; if pending/failed, contact support.</li>
+          <li>Click <strong>Refund</strong> (or the refund button in order details). Choose items/amount to refund and add a reason (e.g., “Damaged item”).</li>
+          <li>If a partial refund, set the correct amount and confirm. If full refund, you can refund entire order amount.</li>
+          <li>Confirm and submit refund. System will create a refund record and (if integrated) call the payment gateway to return funds.</li>
+          <li>Notify the customer via email or order notes to confirm refund processed.</li>
+        </ol>
+        <p class="note">Tip: Keep refund reasons short and consistent for reporting. If payment gateway errors, contact payments support team.</p>
+      </section>
+
+      <section id="user-management" class="doc-section">
+        <h2>User management</h2>
+        <p>Manage admin/seller and customer accounts from the Users/Customers area. For seller/admin users, follow role-based access rules.</p>
+        <ol>
+          <li>Open <strong>Settings → Users & Roles</strong> (or <strong>Customers</strong> for customers).</li>
+          <li>To add an admin/seller: create user, input email, assign role (Admin/Seller/Manager/Support), and send invite link if available.</li>
+          <li>To reset password: under user detail choose reset password or send password reset email.</li>
+          <li>To remove a user: disable or delete the account, depending on retention rules.</li>
+          <li>Audit user activity regularly and remove unused accounts.</li>
+        </ol>
+        <p class="note">Tip: Use MFA for all seller accounts — it greatly reduces risk.</p>
+      </section>
+
+      <section id="inventory-stock" class="doc-section">
+        <h2>Inventory & stock</h2>
+        <p>Keep stock accurate to avoid overselling. Use bulk upload for many products, and low-stock thresholds for alerts.</p>
+        <ol>
+          <li>Open a product → Inventory section.</li>
+          <li>Enable <strong>Track inventory</strong> and set quantity for each variant.</li>
+          <li>For large updates, use <strong>CSV bulk import</strong> (format: SKU, Quantity) via Products → Import.</li>
+          <li>Set <strong>Low stock threshold</strong> in Settings to get warnings on dashboard.</li>
+          <li>When receiving new stock, update quantities immediately and record supplier note.</li>
+        </ol>
+        <p class="note">Tip: Reconcile physically vs system stock monthly to find errors early.</p>
+      </section>
+
+      <section id="generating-reports" class="doc-section">
+        <h2>Generating reports</h2>
+        <p>Reports help you analyze sales, refunds, top products, and customers. Use filters to refine results.</p>
+        <ol>
+          <li>Go to <strong>Reports</strong>.</li>
+          <li>Choose report type (Sales / Orders / Customers / Inventory).</li>
+          <li>Select date range and optional filters (status, payment method, channel).</li>
+          <li>Click <strong>Generate</strong> and review the summary and chart.</li>
+          <li>Export as CSV to download and open in Excel/Sheets for deeper analysis.</li>
+        </ol>
+        <p class="note">Tip: Save commonly used filters for quick reuse (if your app supports saved filters).</p>
+      </section>
+
+      <section id="account-security" class="doc-section">
+        <h2>Account & security</h2>
+        <p>Security keeps your store and customers safe. These items are essential: strong passwords, roles, and two-factor auth.</p>
+        <ol>
+          <li>Use role-based access: create roles for support, inventory, finance, etc. Grant only needed permissions.</li>
+          <li>Enforce strong passwords and rotate admin passwords occasionally.</li>
+          <li>Enable Two-Factor Authentication for all seller accounts (use authenticator apps where possible).</li>
+          <li>Monitor login attempts and lock out suspicious activity.</li>
+        </ol>
+        <p class="note">Tip: Keep an emergency contact and documented recovery process in case of lost admin access.</p>
+      </section>
+
+      <hr style="margin-top:18px;" />
+      <p id="copyright" class="copyright">© 2025 KashCart. All rights reserved.</p>
+    </div>
+  </main>
+
+  <script>window.__API_BASE__='http://127.0.0.1:5001'</script>
+  <script src="/seller/javascript/nav-avatar.js"></script>
+</body>
+</html>

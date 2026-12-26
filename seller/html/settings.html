@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin — Settings</title>
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+
+  <!-- keep dashboard CSS so header/sidebar/footer look identical to dashboard -->
+  
+  <link rel="stylesheet" href="/seller/css/products.css">
+  <link rel="stylesheet" href="/seller/css/settings.css"> <!-- new -->
+  <link rel="stylesheet" href="/seller/css/logout-modal.css">
+  <link rel="stylesheet" href="../../customer/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="/seller/css/account-gate.css">
+</head>
+<body class="admin">
+  <!-- === DASHBOARD HEADER (exactly same as dashboard.html) === -->
+  <nav class="navbar admin-navbar">
+    <div class="logo">
+      <img src="/images/logo.jpg" alt="KashCart Logo" />
+    </div>
+
+    <div class="nav-container">
+      <ul class="nav-links">
+        <li><a href="/customer/html/index.html">Store</a></li>
+        <li><a href="/seller/html/support.html">Support</a></li>
+
+        <div class="search">
+          <input type="text" id="global-search" placeholder="Search orders, products..." />
+          <button id="searchBtn">Search</button>
+        </div>
+
+        <!-- Profile -->
+        <li>
+          <a href="/seller/html/admin-profile.html" class="profile-link">
+            <img src="/images/admin-avatar.avif" alt="Profile" class="profile-avatar">
+          </a>
+        </li>
+
+        <!-- Logout -->
+        <li>
+          <button id="logoutBtn" class="logout-btn">
+            <i class="fas fa-sign-out-alt"></i> Logout
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- IMPORTANT: page-inner centralizes content and keeps header full width -->
+  <div class="admin-shell">
+    <div class="page-inner">
+      <!-- === DASHBOARD SIDEBAR (copied from your dashboard.html) === -->
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-top">
+          <div class="avatar">
+            <img src="/images/admin-avatar.avif" alt="admin avatar" />
+          </div>
+          <h4>Seller</h4>
+        </div>
+
+        <ul class="sidebar-nav">
+          <li><a href="/seller/html/dashboard.html"><i class="fa fa-chart-line"></i> Dashboard</a></li>
+          <li><a href="/seller/html/products.html"><i class="fa fa-box"></i> Products</a></li>
+          <li><a href="/seller/html/orders.html"><i class="fa fa-shopping-basket"></i> Orders</a></li>
+          <li><a href="/seller/html/customers.html"><i class="fa fa-users"></i> Customers</a></li>
+          <li><a href="/seller/html/reports.html"><i class="fa fa-file-alt"></i> Reports</a></li>
+          <li class="active"><a href="/seller/html/settings.html"><i class="fa fa-cog"></i> Settings</a></li>
+        </ul>
+
+        <button class="decor-icon" aria-label="Menu handle" title="Menu">
+          <i class="fa-solid fa-grip-lines-vertical"></i>
+        </button>      
+      </aside>
+
+      <!-- === MAIN CONTENT (Settings) === -->
+      <main class="main-content">
+        <section class="card settings-root">
+          <header class="header">
+            <h1>Settings</h1>
+          </header>
+
+          <div class="settings-grid">
+            <!-- PROFILE SUMMARY CARD -->
+            <section class="setting-card" id="profileCard">
+              <div class="setting-row header-row">
+                <h2 class="setting-title">Profile</h2>
+                <button class="btn small" data-open-modal="profileModal">Edit</button>
+              </div>
+
+              <div class="setting-summary">
+                <div class="summary-row">
+                  <div class="label">Name</div>
+                  <div class="value" id="summaryAdminName">Admin name</div>
+                </div>
+
+                <div class="summary-row">
+                  <div class="label">Email</div>
+                  <div class="value" id="summaryAdminEmail">admin@example.com</div>
+                </div>
+
+                <div class="summary-row">
+                  <div class="label">Phone</div>
+                  <div class="value" id="summaryAdminPhone">+91 98765 43210</div>
+                </div>
+
+                <div class="summary-row avatar-summary">
+                  <div class="label">Avatar</div>
+                  <div class="value">
+                    <div class="avatar-preview-small">
+                      <img src="/images/admin-avatar.avif" alt="admin avatar preview" id="summaryAdminAvatar" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- STORE SUMMARY CARD -->
+            <section class="setting-card" id="storeCard">
+              <div class="setting-row header-row">
+                <h2 class="setting-title">Store</h2>
+                <button class="btn small" data-open-modal="storeModal">Edit</button>
+              </div>
+
+              <div class="setting-summary">
+                <div class="summary-row">
+                  <div class="label">Store name</div>
+                  <div class="value" id="summaryStoreName">FreshMart Grocery</div>
+                </div>
+
+                <div class="summary-row">
+                  <div class="label">Description</div>
+                  <div class="value" id="summaryStoreDesc">Short store description</div>
+                </div>
+
+                <div class="summary-row">
+                  <div class="label">Delivery zones</div>
+                  <div class="value" id="summaryZones">560001, 560002</div>
+                </div>
+
+                <div class="summary-row">
+                  <div class="label">Hours</div>
+                  <div class="value" id="summaryHours">08:00 — 20:00</div>
+                </div>
+              </div>
+            </section>
+
+            <!-- PAYMENT SUMMARY CARD -->
+            <section class="setting-card" id="paymentCard">
+              <div class="setting-row header-row">
+                <h2 class="setting-title">Payment & Billing</h2>
+                <button class="btn small" data-open-modal="paymentModal">Edit</button>
+              </div>
+
+              <div class="setting-summary">
+                <div class="summary-row">
+                  <div class="label">Bank</div>
+                  <div class="value" id="summaryBank">Bank name</div>
+                </div>
+
+                <div class="summary-row">
+                  <div class="label">Account</div>
+                  <div class="value" id="summaryAccount">XXXXXXXXXXXX</div>
+                </div>
+
+                <div class="summary-row">
+                  <div class="label">Payment methods</div>
+                  <div class="value" id="summaryPayMethods">COD, Card, UPI</div>
+                </div>
+              </div>
+            </section>
+
+            <!-- DELIVERY SUMMARY CARD -->
+            <section class="setting-card" id="deliveryCard">
+              <div class="setting-row header-row">
+                <h2 class="setting-title">Delivery</h2>
+                <button class="btn small" data-open-modal="deliveryModal">Edit</button>
+              </div>
+
+              <div class="setting-summary">
+                <div class="summary-row">
+                  <div class="label">Min. order</div>
+                  <div class="value" id="summaryMinOrder">₹ 200</div>
+                </div>
+
+                <div class="summary-row">
+                  <div class="label">Delivery charge</div>
+                  <div class="value" id="summaryCharge">₹ 30</div>
+                </div>
+
+                <div class="summary-row">
+                  <div class="label">Free threshold</div>
+                  <div class="value" id="summaryFreeThreshold">₹ 1000</div>
+                </div>
+              </div>
+            </section>
+          </div> <!-- /.settings-grid -->
+        </section>
+      </main>
+
+      <!-- FOOTER (kept same styling as dashboard) -->
+    </div> <!-- /.page-inner -->
+
+    <footer class="admin-footer">
+      <div class="footer-columns">
+        <div class="column">
+          <h3>Useful Links</h3>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Return Policy</a></li>
+          </ul>
+        </div>
+        <div class="column">
+          <h3>Download App</h3>
+          <p>Coming soon on Android &amp; iOS</p>
+        </div>
+      </div>
+      <p class="copyright">© 2025 KashCart. All rights reserved.</p>
+    </footer>
+  </div> <!-- /.admin-shell -->
+
+  <!-- ---------- MODALS (one per section) ---------- -->
+  <!-- Profile Modal -->
+  <div class="modal" id="profileModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <h2>Edit Profile</h2>
+      <form id="profileForm" class="modal-form" novalidate>
+        <div class="form-row">
+          <label for="mAdminName">Name</label>
+          <input id="mAdminName" type="text" />
+        </div>
+        <div class="form-row">
+          <label for="mAdminEmail">Email</label>
+          <input id="mAdminEmail" type="email" />
+        </div>
+        <div class="form-row">
+          <label for="mAdminPhone">Phone</label>
+          <input id="mAdminPhone" type="text" />
+        </div>
+        <div class="form-row">
+          <label for="mAdminPassword">Password</label>
+          <input id="mAdminPassword" type="password" />
+        </div>
+
+        <div class="form-row">
+          <label>Profile picture</label>
+          <div class="avatar-uploader">
+            <div class="avatar-preview">
+              <img id="mAvatarPreview" src="/images/admin-avatar.avif" alt="preview" />
+            </div>
+            <div>
+              <input id="mProfileImage" type="file" accept="image/*" />
+              <div class="muted">PNG, JPG — max 2MB</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn secondary" data-close-modal="profileModal">Cancel</button>
+          <button type="submit" class="btn">Save Profile</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Store Modal -->
+  <div class="modal" id="storeModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <h2>Edit Store</h2>
+      <form id="storeFormModal" class="modal-form" novalidate>
+        <div class="form-row">
+          <label for="mStoreName">Store name</label>
+          <input id="mStoreName" type="text" />
+        </div>
+
+        <div class="form-row">
+          <label for="mStoreDescription">Description</label>
+          <textarea id="mStoreDescription"></textarea>
+        </div>
+
+        <div class="form-row">
+          <label for="mDeliveryZones">Delivery zones</label>
+          <input id="mDeliveryZones" type="text" />
+        </div>
+
+        <div class="form-row grid-2">
+          <div>
+            <label for="mOpenTime">Open time</label>
+            <input id="mOpenTime" type="time" />
+          </div>
+          <div>
+            <label for="mCloseTime">Close time</label>
+            <input id="mCloseTime" type="time" />
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn secondary" data-close-modal="storeModal">Cancel</button>
+          <button type="submit" class="btn">Save Store</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Payment Modal -->
+  <div class="modal" id="paymentModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <h2>Edit Payment & Billing</h2>
+      <form id="paymentFormModal" class="modal-form" novalidate>
+        <div class="form-row">
+          <label for="mBankName">Bank name</label>
+          <input id="mBankName" type="text" />
+        </div>
+
+        <div class="form-row">
+          <label for="mAccountNumber">Account number</label>
+          <input id="mAccountNumber" type="text" />
+        </div>
+
+        <div class="form-row">
+          <label>Payment methods</label>
+          <div class="checkbox-row">
+            <label><input type="checkbox" name="mPayMethod" value="COD" /> COD</label>
+            <label><input type="checkbox" name="mPayMethod" value="Card" /> Card</label>
+            <label><input type="checkbox" name="mPayMethod" value="UPI" /> UPI</label>
+            <label><input type="checkbox" name="mPayMethod" value="Wallet" /> Wallet</label>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn secondary" data-close-modal="paymentModal">Cancel</button>
+          <button type="submit" class="btn">Save Payment</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Delivery Modal -->
+  <div class="modal" id="deliveryModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <h2>Edit Delivery</h2>
+      <form id="deliveryFormModal" class="modal-form" novalidate>
+        <div class="form-row">
+          <label for="mMinOrder">Minimum order value</label>
+          <input id="mMinOrder" type="number" />
+        </div>
+
+        <div class="form-row">
+          <label for="mDeliveryCharge">Delivery charge</label>
+          <input id="mDeliveryCharge" type="number" />
+        </div>
+
+        <div class="form-row">
+          <label for="mFreeThreshold">Free delivery threshold</label>
+          <input id="mFreeThreshold" type="number" />
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn secondary" data-close-modal="deliveryModal">Cancel</button>
+          <button type="submit" class="btn">Save Delivery</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="logoutModal" class="modal" aria-hidden="true">
+    <div class="modal-content small">
+      <h2>Confirm Logout</h2>
+      <p>Are you sure you want to logout?</p>
+      <div class="modal-actions">
+        <button id="cancelLogout" class="btn secondary">Cancel</button>
+        <button id="confirmLogout" class="btn danger">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <script>window.__API_BASE__='http://127.0.0.1:5001'</script>
+  <script type="module" src="/seller/javascript/account-gate.js"></script>
+  <script type="module" src="/seller/javascript/settings.js"></script>
+  <script src="/seller/javascript/nav-avatar.js"></script>
+  <script src="/seller/javascript/nav-search.js"></script>
+
+</body>
+</html>

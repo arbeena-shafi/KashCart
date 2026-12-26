@@ -1,0 +1,97 @@
+[
+  {
+    "id": "1",
+    "username": "test.object",
+    "email": "maybechanged@example.com",
+    "role": "admin",
+    "phone": "+91 98765 43277",
+    "address": "123, Some Street, City, State",
+    "avatarUrl": "/images/default-avatar.jpg",
+    "createdAt": "2025-09-05T10:00:00.000Z",
+    "updatedAt": "2025-09-08T10:25:22.679Z"
+  },
+  {
+    "id": "2",
+    "username": "user123",
+    "email": "user@example.com",
+    "role": "seller",
+    "status": "active",
+    "phone": "",
+    "address": "",
+    "avatarUrl": "/images/default-avatar.jpg",
+    "createdAt": "2025-09-04T12:00:00.000Z",
+    "updatedAt": "2025-09-04T12:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "username": "musa@gmail.com",
+    "email": "musa@gmail.com",
+    "phone": "",
+    "address": "",
+    "role": "seller",
+    "status": "active",
+    "avatarUrl": "/images/avatar-placeholder.png",
+    "createdAt": "2025-09-09T10:59:09.316Z",
+    "updatedAt": "2025-09-09T10:59:09.316Z"
+  },
+  {
+    "id": "4",
+    "username": "muntazir@gmail.com",
+    "email": "muntazir@gmail.com",
+    "phone": "",
+    "address": "",
+    "role": "seller",
+    "status": "active",
+    "avatarUrl": "/images/avatar-placeholder.png",
+    "createdAt": "2025-09-09T11:03:03.264Z",
+    "updatedAt": "2025-09-09T11:03:03.264Z"
+  },
+  {
+    "id": "5",
+    "username": "ishan@gmail.com",
+    "email": "ishan@gmail.com",
+    "phone": "",
+    "address": "",
+    "role": "seller",
+    "status": "active",
+    "avatarUrl": "/images/avatar-placeholder.png",
+    "createdAt": "2025-09-09T11:07:38.838Z",
+    "updatedAt": "2025-09-09T11:07:38.838Z"
+  },
+  {
+    "id": "6",
+    "username": "Arbeena Shafi",
+    "email": "arbeena@example.com",
+    "phone": "+91 99999 11111",
+    "address": "Rathpora Eidgah",
+    "role": "buyer",
+    "status": "active",
+    "avatarUrl": "/images/avatar-placeholder.png",
+    "createdAt": "2025-09-09T11:10:03.534Z",
+    "updatedAt": "2025-10-09T06:21:57.410Z"
+  },
+  {
+    "id": "7",
+    "username": "iqbalshafi@gmail.com",
+    "email": "iqbalshafi@gmail.com",
+    "phone": "",
+    "address": "",
+    "role": "buyer",
+    "status": "active",
+    "avatarUrl": "/images/avatar-placeholder.png",
+    "createdAt": "2025-09-09T12:29:05.644Z",
+    "updatedAt": "2025-09-09T12:29:05.644Z"
+  },
+  {
+    "id": "8",
+    "username": "unique.user",
+    "email": "unique@example.com",
+    "phone": "",
+    "address": "",
+    "role": "buyer",
+    "status": "active",
+    "avatarUrl": "/images/avatar-placeholder.png",
+    "createdAt": "2025-09-09T12:44:15.383Z",
+    "updatedAt": "2025-09-09T12:44:15.383Z"
+  }
+]

@@ -1,0 +1,28 @@
+
+# Dependencies
+node_modules/
+
+# Session files
+cookies.txt
+
+# Local environment files
+.env
+.env.*
+
+# Backup files
+backups/
+
+# Operating system files
+.DS_Store
+
+# Debug logs
+*.log
+npm-debug.log*
+
+# Editor settings
+.vscode/
+
+# Local documentation and exported data
+README.txt
+project-tree.txt
+export.json

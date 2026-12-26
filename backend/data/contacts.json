@@ -1,0 +1,122 @@
+[
+  {
+    "id": "C-1757586183080",
+    "name": "Sahil",
+    "email": "arbeena@example.com",
+    "subject": "Partnership",
+    "message": "mmkk",
+    "userId": "6",
+    "userRole": "buyer",
+    "ip": "::1",
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+    "createdAt": "2025-09-11T10:23:03.080Z"
+  },
+  {
+    "id": "C-1757586273291",
+    "name": "Dairy Milk",
+    "email": "arbeena@example.com",
+    "subject": "Question",
+    "message": "njnjn",
+    "userId": "6",
+    "userRole": "buyer",
+    "ip": "::1",
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+    "createdAt": "2025-09-11T10:24:33.291Z"
+  },
+  {
+    "id": "C-1757586296008",
+    "name": "Dairy Milk",
+    "email": "arbeena@example.com",
+    "subject": "Question",
+    "message": "jbjvn",
+    "userId": "6",
+    "userRole": "buyer",
+    "ip": "::1",
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+    "createdAt": "2025-09-11T10:24:56.008Z"
+  },
+  {
+    "id": "C-1757586323172",
+    "name": "Mustard Oil",
+    "email": "aisha@example.com",
+    "subject": "Feedback",
+    "message": "ss",
+    "userId": "6",
+    "userRole": "buyer",
+    "ip": "::1",
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+    "createdAt": "2025-09-11T10:25:23.172Z"
+  },
+  {
+    "id": "C-1757586396742",
+    "name": "Arbeena Shafi",
+    "email": "arbeena@example.com",
+    "subject": "Partnership",
+    "message": "lets work together",
+    "userId": "6",
+    "userRole": "buyer",
+    "ip": "::1",
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+    "createdAt": "2025-09-11T10:26:36.742Z"
+  },
+  {
+    "id": "C-1757586556557",
+    "name": "Milk",
+    "email": "arbeena@example.com",
+    "subject": "Feedback",
+    "message": "mkm",
+    "userId": "6",
+    "userRole": "buyer",
+    "ip": "::1",
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+    "createdAt": "2025-09-11T10:29:16.557Z"
+  },
+  {
+    "id": "C-1757586618613",
+    "name": "Sahil",
+    "email": "sahil@gmail.com",
+    "subject": "Feedback",
+    "message": "good",
+    "userId": "6",
+    "userRole": "buyer",
+    "ip": "::1",
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+    "createdAt": "2025-09-11T10:30:18.613Z"
+  },
+  {
+    "id": "C-1759991272190",
+    "name": "Guest User",
+    "email": "guest@example.com",
+    "subject": "Hello",
+    "message": "Just testing",
+    "userId": null,
+    "userRole": null,
+    "ip": "::ffff:127.0.0.1",
+    "ua": "curl/8.7.1",
+    "createdAt": "2025-10-09T06:27:52.190Z"
+  },
+  {
+    "id": "C-1759991288357",
+    "name": "Arbeena Shafi",
+    "email": "arbeena@example.com",
+    "subject": "Support",
+    "message": "Please help me with my order.",
+    "userId": "6",
+    "userRole": "buyer",
+    "ip": "::ffff:127.0.0.1",
+    "ua": "curl/8.7.1",
+    "createdAt": "2025-10-09T06:28:08.357Z"
+  },
+  {
+    "id": "C-1759991393292",
+    "name": "Arbeena Shafi",
+    "email": "arbeena@example.com",
+    "subject": "Question",
+    "message": "Why are you still alive?",
+    "userId": "6",
+    "userRole": "buyer",
+    "ip": "::ffff:127.0.0.1",
+    "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+    "createdAt": "2025-10-09T06:29:53.292Z"
+  }
+]

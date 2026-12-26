@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Select Role | KashCart</title>
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="stylesheet" href="../css/role-select.css">
+  <link rel="stylesheet" href="../css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <div class="overlay">
+    <div class="role-card">
+      <img src="/images/logo.jpg" alt="KashCart Logo" class="logo">
+      <h2>Welcome</h2>
+      <p class="subtitle">How would you like to use KashCart?</p>
+
+      <div class="role-options">
+        <!-- Buyer Card -->
+        <a href="/customer/html/login.html?role=buyer" class="role-option buyer">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <h3>Buyer</h3>
+          <p>Shop groceries, track orders, and manage your cart.</p>
+        </a>
+
+        <!-- Seller Card -->
+        <a href="/seller/html/login.html?role=seller" class="role-option seller">
+          <i class="fa-solid fa-store"></i>
+          <h3>Seller</h3>
+          <p>Manage products, sales, and inventory dashboard.</p>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- javascript files -->
+  <script src="/customer/javascript/auth-client.js"></script>
+  <script src="../javascript/role-select.js"></script>
+</body>
+</html>

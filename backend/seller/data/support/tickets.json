@@ -1,0 +1,118 @@
+[
+  {
+    "id": "t-1775470514624-29",
+    "sellerId": "8",
+    "subject": "Order not updating status",
+    "priority": "Normal",
+    "message": "I processed an order but the status is still showing as pending. Please check if there is a delay or issue in the system.",
+    "attachment": null,
+    "attachmentUrl": null,
+    "status": "open",
+    "createdAt": "2026-04-06T10:15:14.624Z",
+    "updatedAt": "2026-04-06T10:15:14.624Z"
+  },
+  {
+    "id": "t-1759234776296-60",
+    "sellerId": "2",
+    "subject": "Test via console",
+    "priority": "Normal",
+    "message": "Hello support! This is a test.",
+    "attachment": null,
+    "status": "open",
+    "createdAt": "2025-09-30T12:19:36.297Z",
+    "updatedAt": "2025-09-30T12:19:36.297Z"
+  },
+  {
+    "id": "t-1758974633418-650",
+    "sellerId": "2",
+    "subject": "Cannot export orders",
+    "priority": "Normal",
+    "message": "Export button spins forever on Orders page.",
+    "attachment": null,
+    "status": "open",
+    "createdAt": "2025-09-27T12:03:53.418Z",
+    "updatedAt": "2025-09-27T12:03:53.418Z"
+  },
+  {
+    "id": "t-1758964964912-187",
+    "sellerId": "2",
+    "subject": "CSV import issue",
+    "priority": "High",
+    "message": "Header row detection is off for sample file",
+    "attachment": {
+      "filename": "screenshot.png",
+      "path": "seller/data/support/uploads/1758964964909-screenshot.png",
+      "mime": "image/png",
+      "size": 17
+    },
+    "status": "open",
+    "createdAt": "2025-09-27T09:22:44.912Z",
+    "updatedAt": "2025-09-27T09:22:44.912Z"
+  },
+  {
+    "id": "t-1758965100000-101",
+    "sellerId": "2",
+    "subject": "Order not updating to shipped",
+    "priority": "Urgent",
+    "message": "One order is stuck in 'processing' status even after shipment.",
+    "attachment": null,
+    "status": "in progress",
+    "createdAt": "2025-09-26T15:30:00.000Z",
+    "updatedAt": "2025-09-26T16:00:00.000Z"
+  },
+  {
+    "id": "t-1758965200000-102",
+    "sellerId": "2",
+    "subject": "Unable to upload product images",
+    "priority": "Normal",
+    "message": "JPG files larger than 2MB fail to upload.",
+    "attachment": null,
+    "status": "resolved",
+    "createdAt": "2025-09-25T11:10:00.000Z",
+    "updatedAt": "2025-09-25T12:00:00.000Z"
+  },
+  {
+    "id": "t-1758965300000-103",
+    "sellerId": "2",
+    "subject": "Payment gateway timeout",
+    "priority": "High",
+    "message": "Checkout fails with timeout error when using UPI.",
+    "attachment": null,
+    "status": "open",
+    "createdAt": "2025-09-24T09:20:00.000Z",
+    "updatedAt": "2025-09-24T09:20:00.000Z"
+  },
+  {
+    "id": "t-1758965400000-104",
+    "sellerId": "2",
+    "subject": "Low stock warning not showing",
+    "priority": "Low",
+    "message": "Dashboard doesn’t list items below stock threshold.",
+    "attachment": null,
+    "status": "awaiting review",
+    "createdAt": "2025-09-23T14:05:00.000Z",
+    "updatedAt": "2025-09-23T14:05:00.000Z"
+  },
+  {
+    "id": "t-1758965500000-105",
+    "sellerId": "2",
+    "subject": "Request: Dark mode feature",
+    "priority": "Normal",
+    "message": "It would be nice to have a dark mode for the seller dashboard.",
+    "attachment": null,
+    "status": "awaiting review",
+    "createdAt": "2025-09-22T18:40:00.000Z",
+    "updatedAt": "2025-09-22T18:40:00.000Z"
+  },
+  {
+    "id": "t-1758965600000-106",
+    "sellerId": "2",
+    "subject": "Report export not working",
+    "priority": "High",
+    "message": "CSV export button on reports page does nothing.",
+    "attachment": null,
+    "status": "resolved",
+    "createdAt": "2025-09-21T08:15:00.000Z",
+    "updatedAt": "2025-09-21T09:00:00.000Z"
+  }
+]

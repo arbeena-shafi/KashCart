@@ -1,0 +1,178 @@
+.page-content {
+  min-height: calc(100vh - 100px - 60px); /* 100px for navbar, 60px approx for footer */
+}
+
+footer {
+  position: relative; /* keep it part of the page flow */
+  bottom: 0;
+  width: 100%;
+}
+
+.mycart-title {
+  font-size: 20px;
+}
+
+.cart-summary p{
+  font-size: 17px;
+}
+
+.cart-summary strong{
+  font-size: 17px;
+}
+
+.checkout-btn {
+  padding: 8px 12px;
+  font-size: 15px;
+  margin-right: -5px;
+}
+
+/* Disabled state for checkout button */
+.checkout-btn.disabled {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* Remove button smaller + cleaner */
+.remove-btn {
+  font-size: 13px;       /* shrink text */
+  padding: 4px 8px;      /* tighter padding */
+  color: #555;           /* softer gray text */
+}
+
+.remove-btn i {
+  font-size: 14px;       /* smaller dustbin icon */
+  color: #d33;           /* red tone for trash */
+}
+
+.remove-btn:hover i {
+  color: #f44336;  /* bright red only on hover */
+}
+
+/* Center the empty-state row and undo the flex from td:first-child */
+.cart-table td.empty-cell {
+  display: table-cell !important;
+  text-align: center !important;
+  color: #555;
+  padding: 20px;
+}
+
+/* ---- small-screen improvements (add after existing cart.css) ---- */
+
+/* Allow table cells to wrap text on small screens */
+.cart-table td,
+.cart-table th {
+  white-space: normal;    /* previously you had nowrap; make it normal so lines can wrap */
+  word-break: break-word;
+}
+
+/* Slightly reduce paddings earlier to avoid early wrap */
+@media (max-width: 980px) {
+  .cart-table th, .cart-table td {
+    padding: 8px 10px;
+    font-size: 0.95rem;
+  }
+}
+
+/* On very narrow screens, make each row display as stacked blocks for readability */
+@media (max-width: 640px) {
+  .cart-table thead { display: none; } /* hide header - we'll show the keys inline */
+  .cart-table, .cart-table tbody, .cart-table tr, .cart-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .cart-table tr {
+    margin-bottom: 14px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.04);
+    padding: 10px;
+  }
+
+  /* each cell becomes a labeled row: we put the column name before the cell content */
+  .cart-table td {
+    padding: 8px 6px;
+    text-align: left;
+    border: none;
+    position: relative;
+  }
+
+  /* use data-* attribute fallback when possible, but here we inject the label using CSS content */
+  .cart-table td:nth-of-type(1):before { content: "Product"; font-weight: 700; display:block; margin-bottom:6px; color:#222; }
+  .cart-table td:nth-of-type(2):before { content: "Price"; font-weight: 700; display:block; margin-bottom:6px; color:#222; }
+  .cart-table td:nth-of-type(3):before { content: "Quantity"; font-weight: 700; display:block; margin-bottom:6px; color:#222; }
+  .cart-table td:nth-of-type(4):before { content: "Total"; font-weight: 700; display:block; margin-bottom:6px; color:#222; }
+  .cart-table td:nth-of-type(5):before { content: "Remove"; font-weight: 700; display:block; margin-bottom:6px; color:#222; }
+
+  /* make quantity input and buttons full width where appropriate */
+  .cart-table input[type="number"] { width: 100%; max-width: 140px; box-sizing: border-box; }
+  .checkout-btn { width: 100%; box-sizing: border-box; display: block; }
+}
+
+/* Simplify cart rows on small screens: show only product image + title (and optionally price) */
+@media (max-width: 640px) {
+  /* hide table header to save space */
+  .cart-table thead { display: none; }
+
+  /* make rows blocky and stack nicely (you may already have a similar block layout) */
+  .cart-table, .cart-table tbody, .cart-table tr, .cart-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .cart-table tr {
+    margin-bottom: 12px;
+    padding: 8px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.04);
+  }
+
+  /* layout product cell horizontally: thumbnail + text */
+  .cart-table td:first-child { /* product cell */
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 6px 8px;
+  }
+
+  .cart-table td:first-child img.cart-img {
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+  }
+
+  .cart-table td:first-child .product-name {
+    font-weight: 700;
+    color: #111;
+    font-size: 0.98rem;
+    line-height: 1.1;
+  }
+
+  /* OPTIONAL: show price under product name (uncomment to enable) */
+  .cart-table td:first-child .product-price {
+    display: block;
+    font-weight: 700;
+    color: #378106;
+    font-size: 0.95rem;
+    margin-top: 4px;
+  }
+
+  /* hide other columns (price, qty, total, remove) */
+  .cart-table td:nth-of-type(2),
+  .cart-table td:nth-of-type(3),
+  .cart-table td:nth-of-type(4),
+  .cart-table td:nth-of-type(5) {
+    display: none;
+  }
+
+  /* make checkout button full width to be easy to tap */
+  .checkout-btn {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+

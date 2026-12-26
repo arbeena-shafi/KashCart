@@ -1,0 +1,112 @@
+/* Background overlay with gradient */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.overlay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  background: #fff;  /* ✅ clean minimal background */
+  padding: 20px;
+}
+
+/* Card container */
+.role-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 40px 30px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+  animation: fadeInUp 0.8s ease;
+}
+
+.role-card h2 {
+  margin-top: 5px;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+/* Role options layout */
+.role-options {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Role option cards */
+.role-option {
+  flex: 1 1 45%;
+  text-decoration: none;
+  background: #f8f9fa;
+  padding: 25px 20px;
+  border-radius: 12px;
+  color: #333;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.role-option i {
+  font-size: 40px;
+  margin-bottom: 12px;
+  color: #28a745;
+}
+
+.role-option h3 {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.role-option p {
+  font-size: 13px;
+  color: #666;
+}
+
+/* Hover effect */
+.role-option:hover {
+  transform: translateY(-6px);
+  background: #fff;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Role-specific colors */
+.role-option.buyer i {
+  color: #007bff; /* blue */
+}
+
+.role-option.seller i {
+  color: #ff6600; /* orange */
+}
+
+/* Simple fade-in animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.logo {
+  max-width: 250px;   /* adjust size */
+  margin: 0 auto 5px auto; /* center and add spacing */
+  display: block;
+  margin-left: 187px;
+}
+

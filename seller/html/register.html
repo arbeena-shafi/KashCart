@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Seller Register | KashCart</title>
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+
+  <!-- Use relative path because this file sits in Admin/ -->
+  <link rel="stylesheet" href="/seller/css/register.css">
+
+  <!-- Font Awesome for eye icons -->
+  <link rel="stylesheet" href="../../customer/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <!-- Seller role banner -->
+  <div class="role-banner-row">
+    <div id="role-banner">
+      You’re on <strong>Seller Registration</strong>. 
+      <a href="/customer/html/registration.html?role=buyer">Switch to Buyer</a>
+    </div>
+  </div>
+  <div class="register-container">
+    <h2>Create a Seller Account</h2>
+
+    <form id="registerForm" novalidate>
+      <input type="text" id="fullname" name="fullname" placeholder="Full Name" required>
+      <input type="text" id="username" name="username" placeholder="Email" required>
+
+      <!-- Password field -->
+      <div class="password-container">
+        <input type="password" id="password" name="password" placeholder="Password" required>
+        <!-- start closed (eye-slash) -->
+        <i class="fa-solid fa-eye-slash toggle-password" data-target="password" title="Show/Hide password"></i>
+      </div>
+
+      <!-- Confirm password field -->
+      <div class="password-container">
+        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm Password" required>
+        <i class="fa-solid fa-eye-slash toggle-password" data-target="confirmPassword" title="Show/Hide password"></i>
+      </div>
+
+      <button type="submit">Register</button>
+      <p id="error-msg" aria-live="polite"></p>
+    </form>
+
+    <p>Already have an account? <a href="login.html?role=seller">Login here</a></p>
+  </div>
+
+  <!-- Use relative path because this file sits in Admin/ -->
+  <script>window.__API_BASE__='http://127.0.0.1:5001'</script>
+  <script src="/customer/javascript/email-lowercase.js"></script>
+  <script src="/seller/javascript/register.js"></script>
+  <script src="/seller/javascript/nav-search.js"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout - KashCart</title>
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/navbar.css">
+  <!-- optional: keep fontawesome for icons -->
+  <link rel="stylesheet" href="../css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar (same structure as homepage) -->
+  <nav class="navbar">
+    <div class="logo">
+      <a href="/customer/html/index.html">
+        <img src="/images/logo.jpg" alt="KashCart Logo" />
+      </a>
+    </div>    
+        <!-- Hamburger Menu Button -->
+    <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">
+      <i class="fas fa-bars"></i>
+    </button>
+    <div class="nav-container">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="search-item">
+          <div class="search">
+            <input type="text" placeholder="Search products..." />
+            <button type="submit">Search</button>
+          </div>
+        </li>
+
+        <li><a id="authLink" href="login.html">Login</a></li>
+        <li>
+          <a href="../html/cart.html" class="cart-icon">
+            <span class="cart-text">Cart</span>
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+  <hr>
+
+  <!-- Checkout main -->
+  <main class="checkout-container" style="padding:40px 5%; max-width:1200px; margin: 0 auto;">
+    <h2 style="color:#378106; margin-bottom:18px;">Checkout</h2>
+
+    <div class="checkout-columns">
+      <!-- Left: Address + Payment -->
+      <div class="checkout-left" style="background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.06);">
+        <section class="address-section">
+          <h3>Delivery Address</h3>
+          <form id="checkout-form" autocomplete="off">
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap:12px;">
+              <div>
+                <input id="fullName" type="text" placeholder="Full name" required />
+                <span class="error-msg" id="error-fullName" style="color:red; font-size:0.8rem;"></span>
+              </div>
+              <div>
+                <input id="phone" type="tel" placeholder="Phone number" required />
+                <span class="error-msg" id="error-phone" style="color:red; font-size:0.8rem;"></span>
+              </div>
+            </div>
+            <div style="margin-top:10px;">
+              <input id="addressLine" type="text" placeholder="Street address, house no., apartment (required)" required style="width:100%;" />
+              <span class="error-msg" id="error-addressLine" style="color:red; font-size:0.8rem;"></span>
+            </div>
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap:12px; margin-top:10px;">
+              <div>
+                <input id="city" type="text" placeholder="City" required />
+                <span class="error-msg" id="error-city" style="color:red; font-size:0.8rem;"></span>
+              </div>
+              <div>
+                <input id="pincode" type="text" placeholder="Pin code" required />
+                <span class="error-msg" id="error-pincode" style="color:red; font-size:0.8rem;"></span>
+              </div>
+            </div>
+          </form>
+        </section>
+
+        <section class="payment-section" style="margin-top:20px;">
+          <h3>Payment Method</h3>
+          <div style="margin-top:8px;">
+            <label><input type="radio" name="payment" value="cod" checked /> Cash on Delivery</label><br>
+            <label><input type="radio" name="payment" value="upi" /> UPI</label><br>
+            <label><input type="radio" name="payment" value="card" /> Credit / Debit Card</label>
+          </div>
+
+          <div id="card-fields" style="display:none; margin-top:12px;">
+            <!-- simple non-functional card UI (for UX only) -->
+            <input id="card-number" type="text" placeholder="Card number" style="width:100%; margin-bottom:4px;" />
+            <span class="error-msg" id="error-card-number" style="color:red; font-size:0.8rem;"></span>
+
+            <div style="display:flex; gap:10px;">
+              <div>
+                <input id="card-exp" type="text" placeholder="MM/YY" />
+                <span class="error-msg" id="error-card-exp" style="color:red; font-size:0.8rem;"></span>
+              </div>
+              <div>
+                <input id="card-cvv" type="text" placeholder="CVV" />
+                <span class="error-msg" id="error-card-cvv" style="color:red; font-size:0.8rem;"></span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Right: Order summary -->
+      <aside class="checkout-right" style="background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.06);">
+        <h3>Order Summary</h3>
+
+        <div id="order-items" style="margin-top:12px; max-height:380px; overflow:auto;">
+          <!-- items loaded by JS -->
+          <p id="empty-msg" style="color:#666;">Loading cart...</p>
+        </div>
+
+        <div style="border-top:1px solid #eee; margin-top:12px; padding-top:12px;">
+          <div style="display:flex; justify-content:space-between; margin-bottom:6px;">
+            <span>Subtotal</span><span id="subtotal">₹0.00</span>
+          </div>
+          <div style="display:flex; justify-content:space-between; margin-bottom:6px;">
+            <span>Delivery</span><span id="delivery">₹0.00</span>
+          </div>
+          <div style="display:flex; justify-content:space-between; font-weight:bold; color:#378106; font-size:1.1rem;">
+            <span>Grand Total:</span><span id="grand-total">₹0.00</span>
+          </div>
+
+          <button id="place-order" type="button" class="checkout-btn" style="width:100%; margin-top:12px;">Place Order</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Footer (same as homepage) -->
+  <footer class="footer">
+    <div class="footer-columns">
+      <div class="column">
+        <h3>Useful Links</h3>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Return Policy</a></li>
+          <li><a href="../html/orders.html">Track Order</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>Categories</h3>
+        <ul>
+          <li><a href="../categories/dairy.html">Dairy, Milk & Eggs</a></li>
+          <li><a href="../categories/snacks.html">Snacks & Munchies</a></li>
+          <li><a href="../categories/cleaningessentials.html">Cleaning Essentials</a></li>
+          <li><a href="../categories/juices.html">Cold Drinks & Juices</a></li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3 id="download-app-text">Download App</h3>
+        <p>Coming soon on Android &amp; iOS</p>
+        <div class="socials">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">© 2025 KashCart. All rights reserved.</p>
+  </footer>
+
+  <!-- scripts -->
+  <script>window.__API_BASE__='http://127.0.0.1:5001'</script>
+  <script src="/customer/javascript/auth-client.js"></script>
+   <script src="/customer/javascript/navbar.js"></script>
+  <script src="../javascript/cartCount.js"></script>
+  <script src="../javascript/navSearch.js"></script>
+  <script src="../javascript/checkout.js"></script>
+</body>
+</html>

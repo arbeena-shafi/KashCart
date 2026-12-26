@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About - KashCart</title>
+  <link rel="icon" type="image/png" href="/images/favicon.png">  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/about.css" />
+  <link rel="stylesheet" href="../css/navbar.css">
+  <link rel="stylesheet" href="../css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="page-wrap">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <a href="/customer/html/index.html">
+        <img src="/images/logo.jpg" alt="KashCart Logo" />
+      </a>
+    </div>
+    <!-- Hamburger Menu Button -->
+    <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">
+      <i class="fas fa-bars"></i>
+    </button>
+    <div class="nav-container">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="search-item">
+          <div class="search">
+            <input type="text" placeholder="Search products..." />
+            <button type="submit">Search</button>
+          </div>
+        </li>
+        <li><a id="authLink" href="login.html">Login</a></li>
+        <li>
+          <a href="cart.html" class="cart-icon">
+            <span class="cart-text">Cart</span>
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+  <hr>
+
+  <!-- About Content -->
+  <main class="container">
+
+    <!-- Hero -->
+    <section class="about-hero">
+      <h1>About KashCart</h1>
+      <p>
+        KashCart is your friendly neighborhood grocery store—online. We bring
+        fresh produce, everyday essentials, and trusted brands to your door,
+        at fair prices and with a smooth shopping experience.
+      </p>
+    </section>
+
+    <!-- Story -->
+    <section class="about-grid">
+      <div>
+        <h2 style="color:var(--brand); margin-bottom:10px;">Our Story</h2>
+        <p class="lead">
+          We started KashCart with a simple idea: grocery shopping should be
+          easy, fast, and reliable. From dairy and breakfast to masalas, rice,
+          snacks, and cleaning essentials—everything you need is just a few
+          clicks away.
+        </p>
+        <p class="lead" style="margin-top:10px;">
+          Today, we’re focused on quality products, transparent pricing, and
+          a smooth checkout & delivery experience—so you can spend less time
+          shopping and more time living.
+        </p>
+      </div>
+      <!-- Replace the image path with a real image in your /images folder -->
+      <img class="about-img" src="/images/about-page-banner.png" alt="KashCart warehouse and operations">
+    </section>
+
+    <!-- Why choose us -->
+    <section class="features">
+      <article class="feature-card">
+        <i class="fa-solid fa-leaf" aria-hidden="true"></i>
+        <h4>Fresh & Trusted</h4>
+        <p>Hand-picked items across categories like Dairy, Fruits & Veg, and more.</p>
+      </article>
+      <article class="feature-card">
+        <i class="fa-solid fa-indian-rupee-sign" aria-hidden="true"></i>
+        <h4>Fair Prices</h4>
+        <p>Competitive pricing with frequent deals and everyday value packs.</p>
+      </article>
+      <article class="feature-card">
+        <i class="fa-solid fa-truck-fast" aria-hidden="true"></i>
+        <h4>Fast Delivery</h4>
+        <p>Simple checkout and quick doorstep delivery in your area.</p>
+      </article>
+      <article class="feature-card">
+        <i class="fa-solid fa-shield-heart" aria-hidden="true"></i>
+        <h4>Reliable Quality</h4>
+        <p>We prioritize quality, safety, and hassle-free returns where applicable.</p>
+      </article>
+    </section>
+
+    <!-- How it works -->
+    <section class="how">
+      <h2 style="color:var(--brand); text-align:center;">How KashCart Works</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h4>Browse</h4>
+          <p>Explore categories like Dairy, Snacks, Juices, Masala, and more.</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h4>Add to Cart</h4>
+          <p>Pick products, adjust quantities, and review your cart.</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h4>Checkout</h4>
+          <p>Secure payment and order confirmation in seconds.</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h4>Doorstep Delivery</h4>
+          <p>Sit back—we’ll deliver your order to your address.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="stat">
+        <h3>1,000+</h3>
+        <p>Products across categories</p>
+      </div>
+      <div class="stat">
+        <h3>12</h3>
+        <p>Main shopping categories</p>
+      </div>
+      <div class="stat">
+        <h3>5★</h3>
+        <p>Customer-first support mindset</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+      <h3>Frequently Asked Questions</h3>
+      <div class="faq-item">
+        <h4>Where do you deliver?</h4>
+        <p>We currently deliver in select local areas. Check availability at checkout.</p>
+      </div>
+      <div class="faq-item">
+        <h4>What about returns/replacements?</h4>
+        <p>If something’s not right, contact us within 24 hours. We’ll make it right as per our policy.</p>
+      </div>
+      <div class="faq-item">
+        <h4>How do I contact support?</h4>
+        <p>Use our Contact page form or write to us—details are on the Contact page.</p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <h3>Have questions or feedback?</h3>
+      <p>We’d love to hear from you. Your inputs help us improve KashCart.</p>
+      <a href="contact.html">Contact Us</a>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-columns">
+      <div class="column">
+        <h3>Useful Links</h3>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Return Policy</a></li>
+          <li><a href="../html/orders.html">Track Order</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>Categories</h3>
+        <ul>
+          <li><a href="../categories/dairy.html">Dairy, Milk & Eggs</a></li>
+          <li><a href="../categories/snacks.html">Snacks & Munchies</a></li>
+          <li><a href="../categories/cleaningessentials.html">Cleaning Essentials</a></li>
+          <li><a href="../categories/juices.html">Cold Drinks & Juices</a></li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3 id="download-app-text">Download App</h3>
+        <p>Coming soon on Android &amp; iOS</p>
+        <div class="socials">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">© 2025 KashCart. All rights reserved.</p>
+  </footer>
+
+  <!-- scripts -->
+  <script src="/customer/javascript/auth-client.js"></script>
+  <script src="/customer/javascript/navbar.js"></script>
+  <script src="../javascript/cartCount.js"></script>
+  <script src="../javascript/navSearch.js"></script>
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Seller — Support</title>
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+
+  <!-- use your existing dashboard + profile CSS so layout is consistent -->
+  <link rel="stylesheet" href="/seller/css/admin-profile.css" />
+  <!-- if you prefer a separate file, create admin-support.css and link here instead -->
+  <link rel="stylesheet" href="/seller/css/support.css">
+  <link rel="stylesheet" href="/seller/css/logout-modal.css">
+
+  <link rel="stylesheet" href="../../customer/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body class="admin">
+  <!-- NAV (same as other pages) -->
+  <nav class="navbar admin-navbar">
+    <div class="logo">
+      <img src="/images/logo.jpg" alt="KashCart Logo" />
+    </div>
+
+    <div class="nav-container">
+      <ul class="nav-links">
+        <li><a href="/customer/html/index.html">Store</a></li>
+        <li><a href="/seller/html/support.html" aria-current="page">Support</a></li>
+
+        <div class="search">
+          <input type="text" id="global-search" placeholder="Search orders, products..." />
+          <button id="searchBtn">Search</button>
+        </div>
+
+        <!-- Profile link -->
+        <li>
+          <a href="/seller/html/admin-profile.html" class="profile-link">
+            <img src="/images/admin-avatar.avif" alt="Profile" class="profile-avatar">
+          </a>
+        </li>
+
+        <!-- Logout -->
+        <li>
+          <button id="logoutBtn" class="logout-btn">
+            <i class="fas fa-sign-out-alt"></i> Logout
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Shell -->
+  <div class="admin-shell">
+    <div class="page-inner">
+      <!-- SIDEBAR (reuse your existing sidebar markup) -->
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-top">
+          <div class="avatar">
+            <img src="/images/admin-avatar.avif" alt="admin avatar" />
+          </div>
+          <h4>Seller</h4>
+        </div>
+
+        <ul class="sidebar-nav">
+          <li><a href="/seller/html/dashboard.html"><i class="fa fa-chart-line"></i> Dashboard</a></li>
+          <li><a href="/seller/html/products.html"><i class="fa fa-box"></i> Products</a></li>
+          <li><a href="/seller/html/orders.html"><i class="fa fa-shopping-basket"></i> Orders</a></li>
+          <li><a href="/seller/html/customers.html"><i class="fa fa-users"></i> Customers</a></li>
+          <li><a href="/seller/html/reports.html"><i class="fa fa-file-alt"></i> Reports</a></li>
+          <li><a href="/seller/html/settings.html"><i class="fa fa-cog"></i> Settings</a></li>
+        </ul>
+
+        <button class="decor-icon" aria-label="Menu handle" title="Menu">
+          <i class="fa-solid fa-grip-lines-vertical"></i>
+        </button>      
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <main class="main-content">
+        <div class="main-header">
+          <h1>Seller Support</h1>
+          <div class="header-actions">
+            <button class="btn" id="newTicketBtn"><i class="fa fa-plus"></i> New Ticket</button>
+          </div>
+        </div>
+
+        <div class="layout-two-col">
+          <!-- Left Column: main support content -->
+          <div>
+            <!-- Help & Documentation -->
+            <section class="card" id="help-docs">
+              <h3>Help & Documentation</h3>
+              <p class="muted" style="margin:0 0 12px 0;">
+                Quick guides to common seller tasks. Click to expand.
+              </p>
+            
+              <ul class="support-docs" style="margin:0;padding-left:0;list-style:none;">
+                <li>
+                  <details>
+                    <summary><strong>Adding a product</strong> — Step-by-step</summary>
+                    <div class="doc-content">
+                      <p>1) Go to <em>Products → Add product</em>.<br>
+                         2) Enter <em>Title</em>, <em>Description</em>, <em>Price</em>.<br>
+                         3) Upload images (preferably AVIF/WEBP; square 1024×1024).<br>
+                         4) (Optional) Add <em>Variants</em> (size, color) and set prices/stock.<br>
+                         5) Set <em>SKU</em> and <em>Inventory</em> quantity.<br>
+                         6) Click <em>Save</em>, then <em>Preview</em> to verify.</p>
+                      <p class="note">Tip: Use short, clear titles and at least one image.</p>
+                    </div>
+                  </details>
+                </li>
+            
+                <li>
+                  <details>
+                    <summary><strong>Managing orders</strong> — Process, refund & track</summary>
+                    <div class="doc-content">
+                      <p>1) Open <em>Orders</em> and select an order.<br>
+                         2) Check <em>Payment status</em> (Paid/Pending/Failed).<br>
+                         3) Update <em>Fulfillment</em> (Packed → Shipped → Delivered).<br>
+                         4) Add tracking ID (if used) and notify customer.<br>
+                         5) For refunds, click <em>Refund</em>, select items/amount, confirm.<br>
+                         6) Save changes; notes are logged in the timeline.</p>
+                      <p class="note">Tip: Keep statuses accurate; it powers reports.</p>
+                    </div>
+                  </details>
+                </li>
+            
+                <li>
+                  <details>
+                    <summary><strong>Inventory & stock</strong> — Keep counts accurate</summary>
+                    <div class="doc-content">
+                      <p>1) Go to <em>Products</em>, open the product.<br>
+                         2) Adjust <em>Quantity</em> (per variant if applicable).<br>
+                         3) Use <em>Bulk update</em> for many items (CSV optional).<br>
+                         4) Set <em>Low-stock threshold</em> in Settings (optional).<br>
+                         5) Save; review low-stock warnings on dashboard.</p>
+                      <p class="note">Tip: Update stock right after receiving new items.</p>
+                    </div>
+                  </details>
+                </li>
+            
+                <li>
+                  <details>
+                    <summary><strong>Generating reports</strong> — Sales, orders, customers</summary>
+                    <div class="doc-content">
+                      <p>1) Open <em>Reports</em>.<br>
+                         2) Choose <em>Type</em> (Sales/Orders/Customers).<br>
+                         3) Set <em>Date range</em> and filters (status, payment, channel).<br>
+                         4) Click <em>Generate</em> to view summary and trends.<br>
+                         5) <em>Export CSV</em> to download (for Excel/Sheets).</p>
+                      <p class="note">Tip: Use consistent date ranges to compare weeks.</p>
+                    </div>
+                  </details>
+                </li>
+            
+                <li>
+                  <details>
+                    <summary><strong>Account & security</strong> — Passwords, roles, 2FA</summary>
+                    <div class="doc-content">
+                      <p>1) Go to <em>Settings → Users & Roles</em>.<br>
+                         2) Create roles with least-privilege permissions.<br>
+                         3) Add users and assign roles.<br>
+                         4) Enable <em>Two-Factor Authentication</em> for sellers.<br>
+                         5) Change your password regularly (use a strong one).</p>
+                      <p class="note">Tip: Remove unused accounts immediately.</p>
+                    </div>
+                  </details>
+                </li>
+              </ul>
+            </section>
+
+            <!-- System status -->
+            <section id="systemStatusCard" class="card" style="margin-top:18px;">
+              <h3>System Status</h3>
+              <p class="muted" style="margin:0 0 12px 0;">Current platform health and recent incidents.</p>
+
+              <div class="status-row" style="display:flex;gap:12px;flex-wrap:wrap;">
+                <div class="status-badge">API: <span id="apiStatus" class="status-na">N/A</span></div>
+                <div class="status-badge">Payments: <span id="paymentsStatus" class="status-na">N/A</span></div>
+                <div class="status-badge">Jobs/Queue: <span id="jobsStatus" class="status-na">N/A</span></div>
+                <div class="status-badge">Database: <span id="dbStatus" class="status-na">N/A</span></div>
+              </div>
+
+              <hr />
+
+              <h3 style="margin-top:12px;">Recent Support Tickets</h3>
+
+                <ul class="activity-list expandable-list" id="ticketList">
+                  <li><span class="muted">#2025-087</span> Order processing delay — in progress</li>
+                  <li><span class="muted">#2025-084</span> Image upload failing for large files — resolved</li>
+                  <li><span class="muted">#2025-071</span> Request: Add CSV import — awaiting review</li>
+                  <li><span class="muted">#2025-063</span> Customer login issues — resolved</li>
+                  <li><span class="muted">#2025-059</span> Discount code not applying — in progress</li>
+                  <li><span class="muted">#2025-054</span> Feature request: Dark mode — awaiting review</li>
+                </ul>
+
+                <button id="toggleTickets" class="btn small secondary">Show more</button>
+            </section>
+          </div>
+
+          <!-- Right column: contact + quick links -->
+          <aside>
+            <!-- Contact Support form -->
+            <section class="card summary-card">
+              <h3>Contact Support</h3>
+              <form id="supportContactForm">
+                <div class="form-row">
+                  <label for="ticket_subject">Subject</label>
+                  <input id="ticket_subject" name="subject" type="text" placeholder="Short summary" required />
+                </div>
+
+                <div class="form-row">
+                  <label for="ticket_priority">Priority</label>
+                  <select id="ticket_priority" name="priority">
+                    <option>Low</option>
+                    <option selected>Normal</option>
+                    <option>High</option>
+                    <option>Urgent</option>
+                  </select>
+                </div>
+
+                <div class="form-row">
+                  <label for="ticket_message">Message</label>
+                  <textarea id="ticket_message" name="message" placeholder="Describe the issue..."></textarea>
+                </div>
+
+                <div class="form-row">
+                  <label for="ticket_attach">Attach screenshot (optional)</label>
+                  <input id="ticket_attach" name="attach" type="file" accept="image/*" />
+                </div>
+
+                <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:10px;">
+                  <button type="button" class="btn small secondary" id="clearTicket">Clear</button>
+                  <button type="submit" class="btn small" id="submitTicket">Submit Ticket</button>
+                </div>
+              </form>
+            </section>
+
+            <!-- Quick Links -->
+            <section class="card" style="margin-top:18px;">
+              <h3>Quick Links</h3>
+              <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
+                <a href="/seller/html/documentation.html#admin-guide" class="muted quick-link" title="Admin Guide">Admin guide — Overview</a>
+                <a href="/seller/html/documentation.html#add-products" class="muted quick-link" title="Adding Products">Adding products</a>
+                <a href="/seller/html/documentation.html#process-refunds" class="muted quick-link" title="How to Process Refunds">How to process refunds</a>
+                <a href="/seller/html/documentation.html#user-management" class="muted quick-link" title="User Management">User management</a>
+                <a href="/seller/html/documentation.html#inventory-stock" class="muted quick-link" title="Inventory & Stock">Inventory & stock</a>
+                <a href="/seller/html/documentation.html#generating-reports" class="muted quick-link" title="Generating Reports">Generating reports</a>
+                <a href="/seller/html/documentation.html#account-security" class="muted quick-link" title="Account & Security">Account & security</a>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </main>
+    </div> <!-- /.page-inner -->
+
+    <!-- FOOTER (same as in other pages) -->
+    <footer class="admin-footer">
+      <div class="footer-columns">
+        <div class="column">
+          <h3>Useful Links</h3>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Return Policy</a></li>
+          </ul>
+        </div>
+        <div class="column">
+          <h3>Download App</h3>
+          <p>Coming soon on Android &amp; iOS</p>
+        </div>
+      </div>
+      <p class="copyright">© 2025 KashCart. All rights reserved.</p>
+    </footer>
+  </div> <!-- /.admin-shell -->
+
+  <div id="logoutModal" class="modal" aria-hidden="true">
+    <div class="modal-content small">
+      <h2>Confirm Logout</h2>
+      <p>Are you sure you want to logout?</p>
+      <div class="modal-actions">
+        <button id="cancelLogout" class="btn secondary">Cancel</button>
+        <button id="confirmLogout" class="btn danger">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast container -->
+  <div id="supportToastContainer"></div>
+
+  <!--JS -->
+  <script>window.__API_BASE__='http://127.0.0.1:5001'</script>
+  <script type="module" src="/seller/javascript/support.js"></script>
+  <script src="/seller/javascript/nav-avatar.js"></script>
+  <script src="/seller/javascript/nav-search.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin — Reports</title>
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+
+  <!-- shared layout CSS -->
+  
+  <link rel="stylesheet" href="/seller/css/products.css" />
+  <!-- page-specific CSS -->
+  <link rel="stylesheet" href="/seller/css/reports.css" />
+  <link rel="stylesheet" href="/seller/css/logout-modal.css">
+  <link rel="stylesheet" href="../../customer/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="/seller/css/account-gate.css">
+</head>
+<body class="admin">
+  <!-- === DASHBOARD HEADER (same as other pages) === -->
+  <nav class="navbar admin-navbar">
+    <div class="logo">
+      <img src="/images/logo.jpg" alt="KashCart Logo" />
+    </div>
+
+    <div class="nav-container">
+      <ul class="nav-links">
+        <li><a href="/customer/html/index.html">Store</a></li>
+        <li><a href="/seller/html/support.html">Support</a></li>
+        <div class="search">
+          <input type="text" id="global-search" placeholder="Search orders, products..." />
+          <button id="searchBtn">Search</button>
+        </div>
+
+        <!-- Profile -->
+        <li>
+          <a href="/seller/html/admin-profile.html" class="profile-link">
+            <img src="/images/admin-avatar.avif" alt="Profile" class="profile-avatar">
+          </a>
+        </li>
+
+        <!-- Logout -->
+        <li>
+          <button id="logoutBtn" class="logout-btn">
+            <i class="fas fa-sign-out-alt"></i> Logout
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- IMPORTANT: page-inner centralizes content and keeps header full width -->
+  <div class="admin-shell">
+    <div class="page-inner">
+      <!-- === DASHBOARD SIDEBAR (same as other pages) === -->
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-top">
+          <div class="avatar">
+            <img src="/images/admin-avatar.avif" alt="admin avatar" />
+          </div>
+          <h4>Seller</h4>
+        </div>
+
+        <ul class="sidebar-nav">
+          <li><a href="/seller/html/dashboard.html"><i class="fa fa-chart-line"></i> Dashboard</a></li>
+          <li><a href="/seller/html/products.html"><i class="fa fa-box"></i> Products</a></li>
+          <li><a href="/seller/html/orders.html"><i class="fa fa-shopping-basket"></i> Orders</a></li>
+          <li><a href="/seller/html/customers.html"><i class="fa fa-users"></i> Customers</a></li>
+          <li class="active"><a href="/seller/html/reports.html"><i class="fa fa-file-alt"></i> Reports</a></li>
+          <li><a href="/seller/html/settings.html"><i class="fa fa-cog"></i> Settings</a></li>
+        </ul>
+
+        <button class="decor-icon" aria-label="Menu handle" title="Menu">
+          <i class="fa-solid fa-grip-lines-vertical"></i>
+        </button>     
+      </aside>
+
+      <!-- === MAIN CONTENT (Reports) === -->
+      <main class="main-content">
+        <section class="card reports-card">
+          <header class="header">
+            <h1>Reports</h1>
+            <div class="header-actions">
+              <select id="reportRange" aria-label="Report range">
+                <option value="30">Last 30 days</option>
+                <option value="90">Last 90 days</option>
+                <option value="365">Last 12 months</option>
+              </select>
+              <button class="btn" id="exportCsv">Export CSV</button>
+            </div>
+          </header>
+
+          <!-- Top summary stats -->
+          <div class="cards-grid" role="region" aria-label="Key metrics">
+            <div class="card-stat">
+              <div class="stat-label">Total Sales</div>
+              <div class="stat-value" id="statSales">₹ 124,240</div>
+              <div class="stat-sub">Last 30 days</div>
+            </div>
+
+            <div class="card-stat">
+              <div class="stat-label">Total Orders</div>
+              <div class="stat-value" id="statOrders">2,340</div>
+              <div class="stat-sub">Last 30 days</div>
+            </div>
+
+            <div class="card-stat">
+              <div class="stat-label">Avg. Order Value</div>
+              <div class="stat-value" id="statAOV">₹ 530</div>
+              <div class="stat-sub">Average</div>
+            </div>
+
+            <div class="card-stat">
+              <div class="stat-label">Refunds</div>
+              <div class="stat-value" id="statRefunds">₹ 4,120</div>
+              <div class="stat-sub">Last 30 days</div>
+            </div>
+          </div>
+
+          <!-- Charts area -->
+          <div class="charts-grid">
+            <div class="chart-card">
+              <h3>Sales — Last 12 months</h3>
+              <canvas id="salesChart" aria-label="Monthly sales chart" role="img"></canvas>
+            </div>
+
+            <div class="chart-card">
+              <h3>Payment Methods</h3>
+              <canvas id="paymentsChart" aria-label="Payment methods breakdown" role="img"></canvas>
+            </div>
+          </div>
+
+          <!-- Tables: top products / top customers -->
+          <div class="tables-row">
+            <div class="table-card">
+              <h3>Top Selling Products</h3>
+              <div class="table-wrap">
+                <table class="reports-table" aria-label="Top selling products">
+                  <thead>
+                    <tr><th>Product</th><th>Units</th><th>Revenue</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Tomato (1kg)</td><td>1,420</td><td>₹ 56,800</td></tr>
+                    <tr><td>Paneer 200g</td><td>980</td><td>₹ 45,600</td></tr>
+                    <tr><td>Bread</td><td>830</td><td>₹ 12,400</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="table-card">
+              <h3>Top Customers</h3>
+              <div class="table-wrap">
+                <table class="reports-table" aria-label="Top customers">
+                  <thead>
+                    <tr><th>Customer</th><th>Orders</th><th>Spent</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Ayesha Khan</td><td>12</td><td>₹ 18,420</td></tr>
+                    <tr><td>Bilal Ahmed</td><td>9</td><td>₹ 12,300</td></tr>
+                    <tr><td>Fatima R.</td><td>6</td><td>₹ 8,150</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+        </section>
+      </main>
+    </div> <!-- /.page-inner -->
+
+    <!-- FOOTER (kept same styling as dashboard) -->
+    <footer class="admin-footer">
+      <div class="footer-columns">
+        <div class="column">
+          <h3>Useful Links</h3>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Return Policy</a></li>
+          </ul>
+        </div>
+        <div class="column">
+          <h3>Download App</h3>
+          <p>Coming soon on Android &amp; iOS</p>
+        </div>
+      </div>
+      <p class="copyright">© 2025 KashCart. All rights reserved.</p>
+    </footer>
+  </div> <!-- /.admin-shell -->
+
+  <div id="logoutModal" class="modal" aria-hidden="true">
+    <div class="modal-content small">
+      <h2>Confirm Logout</h2>
+      <p>Are you sure you want to logout?</p>
+      <div class="modal-actions">
+        <button id="cancelLogout" class="btn secondary">Cancel</button>
+        <button id="confirmLogout" class="btn danger">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chart.js CDN (minimal JS added to render demo charts) -->
+  <script>window.__API_BASE__='http://127.0.0.1:5001'</script>
+  <script type="module" src="/seller/javascript/account-gate.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script type="module" src="/seller/javascript/reports.js"></script>
+  <script src="/seller/javascript/nav-avatar.js"></script>
+  <script src="/seller/javascript/nav-search.js"></script>
+
+</body>
+</html>

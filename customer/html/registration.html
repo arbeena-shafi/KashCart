@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | KashCart</title>
+  <link rel="stylesheet" href="../css/register.css">
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="stylesheet" href="../css/global.css">
+
+  <!-- Font Awesome for eye icon -->
+  <link rel="stylesheet" href="../css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <!-- Buyer role banner -->
+  <div class="role-banner-row">
+    <div id="role-banner">
+      You’re on <strong>Buyer Registration</strong>. 
+      <a href="/seller/html/register.html?role=seller">Switch to Seller</a>
+    </div>
+  </div>
+  <div class="register-container">
+    <h2>Create an Account</h2>
+    <form id="registerForm">
+      <input type="text" id="fullname" name="fullname" placeholder="Full Name" required>
+      <input type="text" id="username" name="username" placeholder="Email" required>
+
+      <div class="password-container">
+        <input type="password" id="password" name="password" placeholder="Password" required>
+        <i class="fa fa-eye toggle-password" data-target="password"></i>
+      </div>
+
+      <div class="password-container">
+        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm Password" required>
+        <i class="fa fa-eye toggle-password" data-target="confirmPassword"></i>
+      </div>
+
+      <button type="submit">Register</button>
+      <p id="error-msg"></p>
+    </form>
+    <p>Already have an account? <a href="login.html?role=buyer">Login here</a></p>
+  </div>
+
+  <script>window.__API_BASE__='http://127.0.0.1:5001'</script>
+  <script src="../javascript/email-lowercase.js"></script>
+  <script src="/customer/javascript/auth-client.js"></script>
+  <script src="../javascript/register.js"></script>
+</body>
+</html>

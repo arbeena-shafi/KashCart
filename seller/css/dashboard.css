@@ -1,0 +1,1037 @@
+/* Dashboard-specific styles — place in /admin/css/dashboard.css */
+/* Uses variables already defined in products.css (:root) */
+
+/* Prevent unwanted horizontal scrolling */
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;  /* stops side scrolling */
+}
+
+.page-inner {
+  background: rgb(255, 255, 255);
+  max-width: 100%;          /* don't exceed viewport */
+  width: 100%;
+  display: flex;
+  flex: 1 1 auto;
+  gap: 0;
+  padding: 0;
+  align-items: flex-start;
+  margin-left: 0px; /* space for sidebar */
+  box-sizing: border-box;   /* ensures padding doesn’t add overflow */
+}
+
+.main-content {
+  padding: 0px;
+  margin-left: var(--sidebar-width);
+  margin-top: var(--header-height);
+  width: calc(100% - var(--sidebar-width)); /* fill rest of screen */
+  overflow-x: hidden;  /* no side scroll */
+}
+
+.main-top {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  padding:18px;
+}
+
+.main-top-left h1 {
+  margin:0;
+  font-size:20px;
+  color:var(--accent);
+}
+.main-top-left .muted {
+  margin:6px 0 0 0;
+  color:var(--muted);
+  font-size:13px;
+}
+
+.main-top-actions { display:flex; gap:8px; align-items:center; }
+
+/* KPI card small layout */
+.kpi-cards { margin: 18px 0 20px 0; grid-template-columns: repeat(4,1fr); }
+.kpi { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:16px; }
+.kpi-left { display:flex; gap:12px; align-items:center; }
+.kpi-icon {
+  width:56px; height:56px; border-radius:12px; display:flex; align-items:center; justify-content:center;
+  font-size:20px; color:white;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.06);
+}
+.kpi-icon i { font-size:18px; }
+.bg-accent { background: linear-gradient(135deg,#111827,#0b5fff); }
+.bg-success { background: linear-gradient(135deg,#16a34a,#4ade80); }
+.bg-primary { background: linear-gradient(135deg,#0b5fff,#6ea8ff); }
+.bg-muted { background: linear-gradient(135deg,#6b7280,#9aa4b2); }
+
+.kpi small { color:var(--muted); display:block; font-size:13px; }
+.kpi h3 { margin:0; font-size:20px; color:var(--accent); }
+
+/* trend badges */
+.kpi-trend { font-weight:700; padding:6px 10px; border-radius:10px; font-size:13px; }
+.kpi-trend.positive { background: rgba(16,185,129,0.12); color: #059669; }
+.kpi-trend.neutral { background: rgba(59,130,246,0.08); color: #2563eb; }
+.kpi-trend.negative { background: rgba(239,68,68,0.08); color: #dc2626; }
+
+/* Charts and summary column */
+.layout-two-col { margin-bottom:18px; grid-template-columns: 1fr 320px; align-items:start; }
+.charts .chart-card h4, .summary-card h4 { margin:0 0 10px 0; color:var(--accent); font-size:16px; }
+
+/* chart placeholder styling */
+.chart-placeholder { height:140px; display:flex; align-items:center; justify-content:center; margin-bottom:8px; }
+.chart-placeholder .sparkline { width:100%; height:120px; }
+
+/* simple order status mini pie (visual placeholders only) */
+.mini-pie { display:flex; gap:8px; align-items:center; justify-content:space-between; padding:6px 0; }
+.mini-pie .slice { flex:1; padding:10px; background:linear-gradient(180deg,#fff,#f8fafc); border-radius:8px; text-align:center; box-shadow:var(--shadow-sm); }
+.mini-pie .slice strong { display:block; font-size:14px; margin-bottom:6px; color:var(--accent); }
+.mini-pie .slice span { font-weight:700; color:var(--muted); }
+
+/* Orders table tweaks */
+.orders-section { margin-top: 12px; }
+.orders-section .orders-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+.orders-table { min-width:700px; }
+
+/* Responsive adjustments */
+@media (max-width: 1100px) {
+  .kpi-cards { grid-template-columns: repeat(2,1fr); }
+  .layout-two-col { grid-template-columns: 1fr; }
+  .summary-card { order: 2; }
+  .charts { order: 1; }
+  .page-inner { margin-left: 0; }
+  .sidebar { transform: translateX(-100%); position: fixed; z-index: 1200; } /* hidden by default on small screens */
+}
+
+
+/* small accessibility-friendly tweaks */
+.kpi .kpi-left { min-width:0; }
+.kpi h3 {
+  white-space: nowrap;
+  overflow: visible;
+  font-size: 18px;
+}
+
+/* a small visual lift for the admin footer inside main content */
+.main-content .admin-footer {
+  margin-top: 20px;
+  border-radius: 8px;
+  margin-left: 0px;
+}
+
+.main-top.card {
+  height: 120px;  /* welcome admin card's height */
+}
+
+/* Chart wrappers */
+/* Make the Sales chart fill the card so there isn't a big blank area below it */
+.chart-card { 
+  display: flex; 
+  flex-direction: column; 
+}
+
+.chart-canvas-wrap {
+  flex: 1 1 auto;         /* stretch to fill the card */
+  min-height: 220px;      /* was 160px; gives the chart more room by default */
+  width: 100%;
+  padding: 6px 0 0 0;
+}
+
+/* keep the existing canvas scaling; JS will size height based on parent */
+.chart-canvas-wrap canvas {
+  width: 100%;
+  height: auto;
+}
+
+.chart-canvas-wrap.small { 
+  height: 400px; 
+  width: 400px;
+  margin: 0 auto;
+
+} /* for status chart (smaller) */
+
+.chart-canvas-wrap canvas {
+  width: 100%;
+  height: auto;
+}
+
+/* Legend (small inline) */
+.status-legend {
+  display:flex;
+  gap:12px;
+  margin-top:8px;
+  flex-wrap:wrap;
+  color:var(--muted);
+  font-size:13px;
+}
+.status-legend .dot {
+  width:12px;
+  height:12px;
+  border-radius:50%;
+  display:inline-block;
+  margin-right:8px;
+  vertical-align:middle;
+  box-shadow: 0 2px 6px rgba(11,95,255,0.08);
+}
+
+/* Slight card spacing to give charts breathing room */
+.chart-card { padding-bottom:12px; }
+
+/* Responsive: make charts taller on larger screens */
+@media (min-width: 1100px) {
+  .chart-canvas-wrap { height: 200px; }
+  .chart-canvas-wrap.small { height: 160px; }
+}
+
+/* -----------------------------
+   Top products — dashboard tweaks
+   Paste at the end of dashboard.css
+   ----------------------------- */
+
+   .right-column { /* ensure the right column stacks nicely and cards can stretch */
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  /* Make right-side cards share available height (summary + top-products) */
+  .right-column > .card,
+  .right-column > .summary-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-height: 0;         /* required so children can shrink properly (for overflow) */
+  }
+  
+  /* Top products card specific */
+  .top-products-card {
+    padding: 16px;
+    background: var(--card);        /* consistent card bg from variables */
+    border-radius: 10px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  /* Card header */
+  .top-products-card > h4 {
+    margin: 0;
+    font-size: 15px;
+    color: var(--accent);
+    font-weight: 700;
+  }
+  
+  /* Constrain list height so card doesn't grow indefinitely; allow scrolling */
+  .top-products-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    overflow: auto;
+    /* leave enough room for the 'view all' button */
+    max-height: calc( (var(--dashboard-right-height, 420px)) - 120px );
+    flex: 1 1 auto;
+  }
+  
+  /* single product row */
+  .tp-item {
+    display: grid;
+    grid-template-columns: 48px 1fr auto; /* thumb | meta | value */
+    gap: 10px;
+    align-items: center;
+    padding: 8px;
+    border-radius: 8px;
+    background: linear-gradient(180deg,#fff,#fbfcfe);
+    border: 1px solid rgba(15,23,42,0.03);
+    box-shadow: 0 4px 10px rgba(2,6,23,0.03);
+    min-width: 0; /* allow text truncation */
+    cursor: pointer;
+  }
+  
+  /* thumbnail */
+  .thumb-xs {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #f5f7fb;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex: 0 0 48px;
+  }
+  .thumb-xs img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  
+  /* product meta */
+  .tp-meta {
+    min-width: 0;            /* for text-overflow to work inside a grid */
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .tp-name {
+    font-weight: 700;
+    color: var(--accent);
+    font-size: 14px;
+    line-height: 1.1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .tp-sub {
+    color: var(--muted);
+    font-size: 12px;
+  }
+  
+  /* right aligned value */
+  .tp-value {
+    font-weight: 700;
+    color: var(--accent);
+    font-size: 13px;
+    white-space: nowrap;
+    flex: 0 0 auto;
+    text-align: right;
+  }
+  
+  /* small 'view all' button row */
+  .top-products-card .btn.small {
+    padding: 8px 12px;
+  }
+  
+  /* Hover focus states (accessibility + affordance) */
+  .tp-item:hover {
+    transform: translateY(-2px);
+    transition: transform .12s ease;
+    box-shadow: 0 8px 18px rgba(2,6,23,0.06);
+  }
+  .tp-item:focus-within {
+    outline: 2px solid rgba(11,95,255,0.12);
+    outline-offset: 2px;
+    border-color: rgba(11,95,255,0.08);
+  }
+  
+  /* If you want the list not to scroll on very short cards, fallback to auto sizing */
+  @media (max-height: 700px) {
+    .top-products-list { max-height: 240px; }
+  }
+  
+  /* Mobile: stack nicely */
+  @media (max-width: 1100px) {
+    .top-products-list { max-height: none; overflow: visible; }
+    .tp-item { grid-template-columns: 44px 1fr; grid-template-rows: auto auto; }
+    .tp-value { grid-column: 2 / 3; grid-row: 1 / 3; align-self: center; justify-self: end; }
+  }
+
+  /* Set manual height for the summary card */
+.summary-card {
+  height: 320px; /* you can change 400px to whatever fits best */
+}
+
+.chart-card.card {
+  height: 100%; /* adjust px as needed */
+}
+
+/* make the two columns equal height */
+.layout-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* left = charts, right = summary/products */
+  gap: 20px;
+  align-items: stretch; /* ensures cards stretch equally */
+}
+
+/* force both top and bottom cards to take 50% of column height */
+.layout-two-col .charts,
+.layout-two-col .right-column {
+  display: grid;
+  grid-template-rows: 1fr 1fr; /* split into equal halves */
+  gap: 20px;
+}
+
+/* make all cards fill their "half" */
+.layout-two-col .card {
+  height: 100%;
+}
+
+/* Quick summary font size adjustments */
+.summary-card .summary-item span {
+  font-size: 14px;   /* smaller for the labels (e.g., "Today's revenue") */
+  color: var(--muted);
+}
+
+.summary-card .summary-item strong {
+  font-size: 15px;   /* smaller for the values (₹ 8,420 etc.) */
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.status-legend {
+  margin-top: 80px; /* fix position of pie chart's below content */
+}
+
+#statusChart {
+  margin-top: 25px; /* fix position of pie chart */
+}
+
+/* Tooltip style */
+.sidebar-tooltip {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  background: #333;
+  color: #fff;
+  padding: 3px 12px;
+  border-radius: 5px;
+  font-size: 13px;
+  opacity: 0.9;
+  z-index: 9999;
+}
+
+/* Offer modal minor styling */
+#offerProducts {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid rgba(15,23,42,0.06);
+  padding: 8px;
+  background: transparent;
+  font-size: 14px;
+}
+#offerType, #offerStart, #offerEnd, #offerNote {
+  width: 100%;
+}
+#offerDetails input, #offerDetails select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid rgba(15,23,42,0.06);
+  background: transparent;
+}
+.offer-toast {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  background: #0b5fff;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(11,95,255,0.12);
+  z-index: 1300;
+  font-weight:700;
+}
+
+  /* Order view modal tweaks */
+#orderModal .modal-card { max-width: 820px; }
+#orderModal h2 { margin: 0; font-size:18px; color:var(--accent); }
+#orderModal .offer-id { font-size:13px; color:var(--muted); }
+
+/* status badge container */
+#orderStatusBadgeContainer .status-badge {
+  padding:6px 10px; border-radius:20px; font-weight:700; font-size:13px;
+}
+
+/* items table reuse .products styles, make header small */
+#viewItemsTable thead th { font-size:13px; color:var(--muted); padding:8px 10px; }
+#viewItemsTable tbody td { padding:8px 10px; font-size:13px; }
+
+/* small responsive tweaks */
+@media (max-width: 900px) {
+  #orderView { grid-template-columns: 1fr; }
+  #viewItemsTable { min-width: 100%; }
+}
+
+/* Ensure modal overlay covers screen and centers card */
+.modal {
+  display: none;             /* controlled via .show */
+  position: fixed;
+  inset: 0;
+  justify-content: center;
+  align-items: center;
+  background: rgba(10,12,20,0.32); /* backdrop so clicks land on modal element */
+  z-index: 1200;
+}
+
+.modal.show { display: flex; }
+
+/* small style for the header badge */
+#orderStatusBadgeContainer { display:flex; align-items:center; }
+
+/* status-badge base style */
+.status-badge {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 13px;
+  display: inline-block;
+}
+
+/* color variations (adapt to your variables) */
+.status-badge.status-pending { background: #fef3c7; color: #92400e; }
+/* Processing = same orange as chart (COLORS.warn) */
+.status-badge.status-processing { background: #fde68a; color: #92400e; } /* amber-200 / amber-800 (orange) */
+.status-badge.status-paid { background: #dcfce7; color: #065f46; }
+.status-badge.status-failed { background: #fee2e2; color: #7f1d1d; }
+.status-badge.status-shipped    { background: #dbeafe; color: #1e3a8a; } /* blue-100 / blue-900 (blue) */
+
+/* Labels like "Order ID", "Order date", "Customer" */
+#orderModal .muted {
+  font-family: "inter", Arial, sans-serif; /* change to any font you want */
+  font-size: 15px;  /* label size */
+  font-weight: 600; /* make labels bolder */
+  color: #555;      /* softer gray */
+  margin-bottom: 3px;
+}
+
+/* Values like actual ID, date, customer name */
+#orderModal #viewOrderId,
+#orderModal #viewOrderDate,
+#orderModal #viewCustomerName,
+#orderModal #viewCustomerContact,
+#orderModal #viewCustomerAddress,
+#orderModal #viewItemsCount,
+#orderModal #viewOrderTotal {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 11px;
+}
+
+/* Make summary card fill its column and pin actions to bottom */
+.summary-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  box-sizing: border-box;
+  height: 100%;
+}
+
+/* main content area within the card that should grow */
+.summary-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1 1 auto;       /* this grows to fill available space */
+  overflow: auto;       /* in case content overflows on small screens */
+}
+
+/* small spacing for each summary row and value alignment */
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px dashed rgba(15,23,42,0.04);
+  padding-bottom: 10px;
+}
+
+/* label style (left) and value style (right) */
+.summary-item span { color: var(--muted); font-size: 14px; }
+.summary-item strong { font-size: 15px; color: var(--accent); font-weight:700; }
+
+/* actions pinned to bottom */
+.summary-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;   /* align to right side */
+  margin-top: 8px;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+/* keep buttons slightly smaller inside card */
+.summary-actions .btn { 
+  padding: 8px 12px; 
+  min-width: 120px; 
+}
+
+/* Top products modal small tweaks (keeps design consistent with dashboard) */
+#topProductsModal { display: none; position: fixed; inset: 0; z-index: 1400; align-items: center; justify-content: center; background: rgba(10,12,20,0.36); }
+#topProductsModal.show { display: flex; }
+#topProductsModal .modal-card { background: var(--card, #fff); border-radius: 12px; padding: 18px; box-shadow: var(--shadow-md, 0 12px 36px rgba(0,0,0,0.18)); position: relative; width: calc(100% - 48px); max-width: 900px; }
+#topProductsModal h2 { margin: 0 0 10px 0; font-size: 18px; color: var(--accent, #0f172a); }
+#topProductsModal .modal-body { padding-right: 4px; } /* a little breathing room */
+#topProductsModal .modal-close { position: absolute; right: 12px; top: 12px; background: transparent; border: none; font-size: 16px; cursor: pointer; color: var(--muted); padding: 6px; border-radius:6px; }
+#topProductsModal .modal-close:hover { color: var(--primary); background: rgba(11,95,255,0.06); }
+
+/* Make sure modal list rows keep same look (tp-item already exists) */
+#modalTopProductsList .tp-item { cursor: default; } /* items not clickable by default */
+/* If you want product rows to be clickable, you can override: */
+#modalTopProductsList .tp-item.clickable { cursor: pointer; }
+
+.thumb-xs img {
+  background: #f5f7fb;
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* make top-products rows show pointer on hover (modal + main list) */
+.top-products-card .tp-item,
+#topProductsModal .tp-item {
+  cursor: pointer;
+}
+
+.orders-table th,
+.orders-table td {
+  text-align: center;
+  vertical-align: middle; /* optional: keeps things nicely aligned */
+  
+}
+
+.orders-table td .actions {
+  display: flex;
+  justify-content: center; /* centers the button horizontally */
+  align-items: center;      /* optional: keeps it vertically centered */
+}
+/* keep actions column small and right-aligned */
+.orders-table td:last-child { text-align: right; }
+
+.orders-table td:nth-child(1) {
+  font-size: 0.82em;
+}
+
+/* Center all columns (Product / Qty / Price / Subtotal) in Order Details modal */
+#viewItemsTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* center header text */
+#viewItemsTable thead th {
+  text-align: right;
+  vertical-align: middle;
+  font-weight: 600;
+  padding: 10px 12px;
+}
+
+/* center all body cells and keep comfortable spacing */
+#viewItemsTable tbody td {
+  text-align: right !important;      /* force center even if something else set inline */
+  vertical-align: middle !important;
+  padding: 10px 12px;
+  white-space: nowrap;                /* keep qty/price compact (remove if you need wrapping) */
+}
+
+/* If you want product cell to allow wrapping but still be centered, override: */
+/* #viewItemsTable tbody td:first-child { white-space: normal; } */
+
+/* Numeric columns: align numbers centrally but ensure monospace-ish spacing (optional) */
+#viewItemsTable tbody td:nth-child(2),
+#viewItemsTable tbody td:nth-child(3),
+#viewItemsTable tbody td:nth-child(4) {
+  font-variant-numeric: tabular-nums;
+}
+
+/* small responsive tweak: reduce padding on narrow screens */
+@media (max-width: 640px) {
+  #viewItemsTable thead th,
+  #viewItemsTable tbody td {
+    padding: 8px 6px;
+  }
+}
+
+#viewItemsTable tbody td:first-child,
+#viewItemsTable thead th:first-child { text-align: left !important; }
+
+.modal .btn {
+  min-width: 110px;
+  padding: 8px 14px;
+  text-align: center;
+}
+.modal .btn.secondary {
+  background: #f3f4f6;
+   border: 1px solid #d1d5db;
+  color: #374151;
+}
+.modal .btn.secondary:hover {
+  background: #e5e7eb;
+}
+
+/* === Order Details Modal: key fields === */
+#orderModal #viewOrderId,
+#orderModal #viewOrderDate,
+#orderModal #viewCustomerName,
+#orderModal #viewCustomerContact,
+#orderModal #viewCustomerAddress {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;   /* base size for all these */
+  color: #111827;    /* dark gray for readability */
+}
+
+/* Order ID: slightly bolder */
+#orderModal #viewOrderId {
+  font-weight: 300;
+  font-size: 11px;
+  color: #6b7280;
+}
+
+/* Order date: lighter (secondary info) */
+#orderModal #viewOrderDate {
+  font-size: 11px;
+  color: #6b7280; /* muted gray */
+}
+
+/* Customer details: match Order ID + Order date style */
+#orderModal #viewCustomerName,
+#orderModal #viewCustomerContact,
+#orderModal #viewCustomerAddress {
+  font-weight: 300 !important;
+  font-size: 11px !important;
+  color: #6b7280 !important;
+}
+
+#orderModal #viewCustomerContact{
+  font-size: 10px !important;
+}
+
+/* Smaller badge style only inside the order modal header */
+#orderModal #orderStatusBadgeContainer .status-badge {
+  font-size: 11px;       /* smaller text */
+  padding: 3px 8px;      /* less padding so it’s not button-like */
+}
+
+/* Order Modal Close Button */
+#orderModal .modal-close-btn {
+  font-size: 20px;        /* bigger “×” */
+  font-weight: 400;
+  line-height: 1;
+  background: transparent;
+  border: none;
+  color: #6b7280;         /* gray (muted) */
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+}
+
+#orderModal .modal-close-btn:hover {
+  background: rgba(0,0,0,0.05); /* light hover background */
+  color: #111827;               /* darker on hover */
+}
+
+#orderModal .modal-close-btn:focus {
+  outline: 2px solid var(--accent, #0b5fff);
+  outline-offset: 2px;
+}
+
+#lowStockTable th, #lowStockTable td { padding: 8px 10px; vertical-align: middle; }
+#lowStockTable th { text-align: center; }
+#lowStockTable th:first-child, #lowStockTable td:first-child { text-align: left; }
+
+/* Low Stock Button */
+#lowStockBtn {
+  background:  #dc2626 ;   
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  font-size: 13px;
+}
+
+#lowStockBtn:hover {
+  background: #dc2626ed;   
+}
+
+/* Dashboard-specific close button */
+.kc-close-btn {
+  position: absolute;
+  top: 14px;
+  right: 13px;
+
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+
+  display: grid;
+  place-items: center;
+
+  background: #111;
+  color: #fff;
+  border: 2px solid #111;
+
+  font-size: 18px;
+  line-height: 1;           /* centers the glyph vertically */
+  cursor: pointer;
+  z-index: 10;
+  transition: transform .12s ease, background .2s ease, box-shadow .2s ease, opacity .2s ease;
+}
+
+/* Small optical nudge; remove if not needed */
+.kc-close-btn { transform: translateY(-1px); }
+.kc-close-btn:hover { transform: translateY(-1px) scale(1.06); }
+.kc-close-btn:active { transform: translateY(-1px) scale(0.96); }
+
+/* Ensure the card is a positioning context */
+.modal-card { position: relative; }
+
+/* More vertical spacing in Low Stock modal table */
+#lowStockTable th,
+#lowStockTable td {
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+#lowStockTable td:last-child,
+#lowStockTable th:last-child {
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: center;       /* center vertically */
+  padding-right: 0;          /* remove the extra push */
+}
+
+/* Manage Stocks icon button (neutral slate by default) */
+.kc-icon-btn.manage-stock {
+  background: #166534;          /* slate-700 */
+  color: #fff;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: 1px solid rgba(0,0,0,.15);
+  transition: transform .12s ease, background .2s ease, box-shadow .2s ease;
+}
+.kc-icon-btn.manage-stock:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(0,0,0,.12);
+}
+
+/* Turn RED when stock is zero */
+.kc-icon-btn.manage-stock.danger {
+  background: #dc2626;          /* red-600 */
+  border-color: rgba(220,38,38,.6);
+}
+.kc-icon-btn.manage-stock.danger:hover {
+   transform: translateY(-1px);
+   box-shadow: 0 6px 18px rgba(0,0,0,.12);
+}
+
+#lowStockModal .modal-card > div:first-child {
+  margin-bottom: -13px;  /* increase/decrease as needed */
+}
+
+/* Link-style CTA button (looks like a link, behaves like a button) */
+.cta-link {
+  all: unset;
+  appearance: none;
+  background: #0b5fff;
+  padding: 8px 14px;
+  font-size: 13px;
+  color: #fff;                 
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;                     /* space before arrow */
+  border-radius: 8px;              /* slight rounding for focus ring */
+  transition: all 0.2s ease-in-out; /* smooth hover animation */
+}
+/* Hover/active states */
+.cta-link:hover { 
+  color: #fff;
+  transform: translateY(-2px);  /* lifts it slightly */
+ }       
+
+/* Accessible focus */
+.cta-link:focus-visible {
+  outline: 2px solid #34d399;                 /* teal-ish ring */
+  outline-offset: 3px;
+}
+
+/* Disabled just in case */
+.cta-link[disabled] {
+  color: #9ca3af;                              /* gray-400 */
+  cursor: not-allowed;
+}
+
+/* Recent Orders: compact status chips (not button-like) */
+.orders-section .status-badge {
+  font-size: 11.5px;        /* was ~13px */
+  font-weight: 600;       /* was 700 */
+  padding: 3px 10px;       /* was 6px 10px */
+  border-radius: 10px;    /* was 20px, less pill = less button feel */
+  line-height: 1.1;
+}
+
+/* Keep your colors, just lighter tints so they don’t read as buttons */
+.status-badge.status-processing { background: #fde68a; color: #92400e; }
+.orders-section .status-badge.status-shipped    { background: #dbeafe; color:#1e3a8a; }
+.orders-section .status-badge.status-paid       { background: #dcfce7; color:#065f46; }
+.orders-section .status-badge.status-failed     { background: #fee2e2; color:#7f1d1d; }
+.orders-section .status-badge.status-pending    { background: #fef3c7; color:#92400e; }
+
+.orders-section .status-badge { background: transparent !important; border: 1px solid currentColor; }
+
+/* Ensure navbar search button shows hand cursor across pages */
+.admin-navbar .search button,
+#searchBtn {
+  cursor: pointer;
+}
+.admin-navbar .search button:hover {
+  filter: brightness(0.95);
+}
+
+:root {
+  /* add if not already defined */
+  --sidebar-width: 250px;
+  --sidebar-collapsed-width: 68px;
+}
+
+/* base sidebar (already there in your CSS) */
+.sidebar {
+  width: var(--sidebar-width);
+  transition: width .25s ease;
+}
+
+/* ✨ collapsed state */
+.sidebar.collapsed {
+  width: var(--sidebar-collapsed-width);
+}
+
+/* shrink the avatar/title area */
+.sidebar .sidebar-top .avatar img { transition: transform .2s ease; }
+.sidebar.collapsed .sidebar-top .avatar img { transform: scale(0.8); }
+
+.sidebar .sidebar-top h4 { 
+  transition: opacity .18s ease, width .18s ease;
+  white-space: nowrap; 
+}
+.sidebar.collapsed .sidebar-top h4 {
+  opacity: 0;
+  width: 0;
+  overflow: hidden;
+}
+
+/* nav links layout */
+.sidebar .sidebar-nav a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+  padding: 10px 12px;
+  border-radius: 8px;
+}
+
+/* hide only the text label when collapsed; keep icons centered */
+.sidebar .sidebar-nav a .label { 
+  transition: opacity .18s ease, width .18s ease, margin .18s ease;
+}
+.sidebar.collapsed .sidebar-nav a {
+  justify-content: center;
+  gap: 0;                    /* no gap when only icons */
+}
+.sidebar.collapsed .sidebar-nav a .label {
+  opacity: 0;
+  width: 0;
+  margin: 0;
+  overflow: hidden;
+}
+
+/* make sure icons remain visible and centered */
+.sidebar .sidebar-nav a i {
+  min-width: 18px; 
+  text-align: center;
+  font-size: 16px;
+}
+
+/* shrink the toggle button a bit in collapsed mode */
+.sidebar .sidebar-toggle {
+  transition: width .18s ease, height .18s ease, font-size .18s ease, padding .18s ease;
+}
+.sidebar.collapsed .sidebar-toggle {
+  width: 36px;
+  height: 36px;
+  font-size: 16px;
+  padding: 0;
+}
+
+/* 📐 main content should reclaim space automatically */
+.main-content {
+  margin-left: var(--sidebar-width);
+  width: calc(100% - var(--sidebar-width));
+  transition: margin-left .25s ease, width .25s ease;
+}
+
+/* sibling selector: when the sidebar is collapsed, adjust main content */
+.sidebar.collapsed + .main-content {
+  margin-left: var(--sidebar-collapsed-width);
+  width: calc(100% - var(--sidebar-collapsed-width));
+}
+
+/* mobile behavior (keep your existing rules, but ensure collapsed width doesn’t break) */
+@media (max-width: 1100px) {
+  .page-inner { margin-left: 0; }
+  .sidebar { transform: translateX(-100%); position: fixed; z-index: 1200; }
+  .sidebar.show { transform: translateX(0); } /* optional if you want slide-in on small screens */
+  .main-content { margin-left: 0; width: 100%; }
+}
+
+/* Reserve space so the bottom icon doesn't overlap last nav item */
+.sidebar { padding-bottom: 72px; }
+
+/* Bottom decorative handle */
+.sidebar .decor-icon {
+  position: absolute;       /* take it out of document flow */
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  width: calc(100% - 40px); /* inset nicely inside the sidebar */
+  height: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 12px;
+
+  color: #e5e7eb;           /* light icon on dark sidebar */
+  cursor: default;          /* decorative (change to pointer if clickable) */
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.02);
+  transition: background .2s ease, border-color .2s ease, box-shadow .2s ease, transform .12s ease;
+  z-index: 1;               /* safely above sidebar content */
+}
+
+.sidebar .decor-icon i {
+  font-size: 16px;          /* the “two lines” icon size */
+  line-height: 1;
+}
+
+/* Subtle hover lift (keep it classy) */
+.sidebar .decor-icon:hover {
+  background: rgba(255,255,255,0.04);
+  border-color: rgba(255,255,255,0.16);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+  transform: translateX(-50%) translateY(-1px);
+}
+
+/* Active press */
+.sidebar .decor-icon:active {
+  transform: translateX(-50%) translateY(0);
+}
+
+.sidebar { width: 250px !important; }
+.main-content {
+  margin-left: 250px !important;
+  width: calc(100% - 250px) !important;
+}
+
+#confirmLogout {
+  background-color: #dc2626;
+  color: #fff;
+  font-size: 14px;
+}
+
+#cancelLogout {
+  background-color: #fff;
+  color: #111;
+}
+

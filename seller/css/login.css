@@ -1,0 +1,146 @@
+/* login.css */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  display: flex;
+  flex-direction: column;   /* stack banner above the card */
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  height: 100vh;
+}
+
+.login-container {
+  background-color: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.login-container input[type="text"],
+.login-container input[type="password"],
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 5px;
+  font-size: 14px;
+  box-sizing: border-box; /* ensures sizes match */
+}
+
+.login-container input[type="text"],
+.login-container input[type="password"] {
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+}
+
+.login-container button {
+  background-color: #378106;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background-color: #45a049;
+}
+
+.login-container p {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.login-container a {
+  color: #378106;
+  text-decoration: none;
+}
+
+.login-container a:hover {
+  text-decoration: underline;
+}
+
+#error-msg {
+  color: red;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Small style for eye icon inside input */
+.password-container {
+  position: relative;
+}
+
+.password-container input {
+  padding-right: 40px; /* space for eye icon */
+}
+
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 37%; /* perfectly centered vertically */
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 16px;
+  color: #666;
+}
+
+/* Role chip row above the card */
+.role-banner-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 12px;
+}
+
+/* --- Seller chip style (Muted Berry premium tone) --- */
+#role-banner {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #fef2f2;         /* soft blush background */
+  border: 1px solid #fca5a5;   /* subtle light border */
+  color: #b91c1c;              /* deep muted-berry text */
+  border-radius: 12px;
+  padding: 5px 12px;
+  font-size: 13px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  opacity: 0;
+  transform: translateY(-4px);
+  animation: sellerRoleChipIn 0.4s ease-out forwards;
+}
+
+@keyframes sellerRoleChipIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#role-banner a {
+  color: #b91c1c;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+#role-banner a:hover {
+  text-decoration: underline;
+}
+
+.role-banner-row {
+  position: absolute;
+  top: 14px;
+  right: 20px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #333;
+}

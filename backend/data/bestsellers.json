@@ -1,0 +1,167 @@
+[
+  {
+    "id": "dairy-1",
+    "name": "Fresh Milk - 1 litre",
+    "description": "Pure cow milk, fresh and rich in nutrients.",
+    "image": "/images/category_images/milk.png",
+    "category": "dairy",
+    "sellers": [
+      { "sellerId": "s1", "sellerName": "Farm Fresh Store", "price": 50, "stock": 24 },
+      { "sellerId": "s2", "sellerName": "Healthy Dairy Mart", "price": 55, "stock": 12 }
+    ]
+  },
+  {
+    "id": "dairy-2",
+    "name": "Cheddar Cheese - 200g",
+    "description": "Creamy cheddar cheese, perfect for sandwiches & pasta.",
+    "image": "/images/category_images/cheese.png",
+    "category": "dairy",
+    "sellers": [
+      { "sellerId": "s1", "sellerName": "Farm Fresh Store", "price": 120, "stock": 15 },
+      { "sellerId": "s3", "sellerName": "Local Grocery", "price": 125, "stock": 0 }
+    ]
+  },
+  {
+    "id": "dairy-3",
+    "name": "Paneer - 250g",
+    "description": "Fresh and soft paneer, ideal for Indian dishes.",
+    "image": "/images/category_images/paneer.png",
+    "category": "dairy",
+    "sellers": [
+      { "sellerId": "2", "sellerName": "Seller 2", "price": 150, "stock": 4 },
+      { "sellerId": "s4", "sellerName": "Grocery Hub", "price": 155, "stock": 0 }
+    ]
+  },
+  {
+    "id": "dairy-4",
+    "name": "Fresh Yogurt - 500g",
+    "description": "Thick and creamy yogurt, made from fresh milk for a smooth texture.",
+    "image": "/images/category_images/yogurt.png",
+    "category": "dairy",
+    "sellers": [
+      { "sellerId": "s2", "sellerName": "Healthy Dairy Mart", "price": 60, "stock": 12 },
+      { "sellerId": "s1", "sellerName": "Farm Fresh Store", "price": 58, "stock": 10 }
+    ]
+  },
+  {
+    "id": "bakery-16",
+    "name": "Fresh White Bread - 400g",
+    "description": "Soft, freshly baked loaf — perfect for sandwiches and toast.",
+    "image": "/images/category_images/whitebread.png",
+    "category": "bakery",
+    "sellers": [
+      { "sellerId": "s12", "sellerName": "BakeHouse", "price": 40, "stock": 0 },
+      { "sellerId": "s9", "sellerName": "SuperMart", "price": 42, "stock": 18 }
+    ]
+  },
+  {
+    "id": "fruits-34",
+    "name": "Fresh Apples - 1kg",
+    "description": "Crisp and juicy apples, rich in fiber and vitamins.",
+    "image": "/images/category_images/apples.png",
+    "category": "fruits",
+    "sellers": [
+      { "sellerId": "s21", "sellerName": "Farm Fresh", "price": 150, "stock": 0 },
+      { "sellerId": "s9", "sellerName": "SuperMart", "price": 155, "stock": 25 }
+    ]
+  },
+  {
+    "id": "vegetables-38",
+    "name": "Potatoes - 1kg",
+    "description": "Farm-fresh potatoes, ideal for a variety of dishes.",
+    "image": "/images/category_images/potatoes.png",
+    "category": "vegetables",
+    "sellers": [
+      { "sellerId": "s21", "sellerName": "Farm Fresh", "price": 35, "stock": 0 },
+      { "sellerId": "s9", "sellerName": "SuperMart", "price": 38, "stock": 14 }
+    ]
+  },
+  {
+    "id": "babycare-12",
+    "name": "Infant Milk Powder - 500g",
+    "description": "Nutritious formula for healthy baby growth.",
+    "image": "/images/category_images/baby-milk-powder.png",
+    "category": "babycare",
+    "sellers": [
+      { "sellerId": "s11", "sellerName": "Organic Kids", "price": 450, "stock": 8 },
+      { "sellerId": "s9", "sellerName": "SuperMart", "price": 455, "stock": 10 }
+    ]
+  },
+  {
+    "id": "cleaning-29",
+    "name": "Laundry Detergent - 1kg",
+    "description": "Powerful stain removal for bright and fresh clothes.",
+    "image": "/images/category_images/detergent.png",
+    "category": "cleaningessentials",
+    "sellers": [
+      { "sellerId": "s17", "sellerName": "Fresh & Bright", "price": 150, "stock": 22 },
+      { "sellerId": "s10", "sellerName": "Daily Mart", "price": 155, "stock": 13 }
+    ]
+  },
+  {
+    "id": "fruits-37",
+    "name": "Fresh Tomatoes - 1kg",
+    "description": "Bright red tomatoes, perfect for cooking and salads.",
+    "image": "/images/category_images/tomatoes.png",
+    "category": "fruits",
+    "sellers": [
+      { "sellerId": "s22", "sellerName": "VeggieMart", "price": 40, "stock": 0 },
+      { "sellerId": "s10", "sellerName": "Daily Mart", "price": 42, "stock": 18 }
+    ]
+  },
+  {
+    "id": "juices-40",
+    "name": "Fresh Orange Juice - 1L",
+    "description": "Refreshing orange juice packed with vitamin C.",
+    "image": "/images/category_images/orangejuice.png",
+    "category": "juices",
+    "sellers": [
+      { "sellerId": "s23", "sellerName": "JuiceMart", "price": 120, "stock": 16 },
+      { "sellerId": "s9", "sellerName": "SuperMart", "price": 125, "stock": 20 }
+    ]
+  },
+  {
+    "id": "fruits-35",
+    "name": "Bananas - 1 dozen",
+    "description": "Sweet and ripe bananas, perfect for snacks and shakes.",
+    "image": "/images/category_images/banana.png",
+    "category": "fruits",
+    "sellers": [
+      { "sellerId": "s22", "sellerName": "VeggieMart", "price": 60, "stock": 25 },
+      { "sellerId": "s10", "sellerName": "Daily Mart", "price": 62, "stock": 20 }
+    ]
+  },
+{
+  "id": "fruits-37",
+  "name": "Fresh Tomatoes - 1kg",
+  "description": "Bright red tomatoes, perfect for cooking and salads.",
+  "image": "/images/category_images/tomatoes.png",
+  "category": "fruits",
+  "sellers": [
+    { "sellerId": "s22", "sellerName": "VeggieMart", "price": 40, "stock": 0 },
+    { "sellerId": "s10", "sellerName": "Daily Mart", "price": 42, "stock": 18 }
+  ]
+},
+{
+  "id": "dairy-2",
+  "name": "Cheddar Cheese - 200g",
+  "description": "Creamy cheddar cheese, perfect for sandwiches & pasta.",
+  "image": "/images/category_images/cheese.png",
+  "category": "dairy",
+  "sellers": [
+    { "sellerId": "s1", "sellerName": "Farm Fresh Store", "price": 120, "stock": 15 },
+    { "sellerId": "s3", "sellerName": "Local Grocery", "price": 125, "stock": 0 }
+  ]
+},
+  {
+    "id": "masala-46",
+    "name": "Turmeric Powder - 500g",
+    "description": "Pure turmeric powder for flavor and health benefits.",
+    "image": "/images/category_images/turmeric.png",
+    "category": "masala",
+    "sellers": [
+      { "sellerId": "s31", "sellerName": "SpiceHub", "price": 80, "stock": 26 },
+      { "sellerId": "s9", "sellerName": "SuperMart", "price": 85, "stock": 11 }
+    ]
+  }
+]

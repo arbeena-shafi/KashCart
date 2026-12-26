@@ -1,0 +1,31 @@
+{
+  "profile": {
+    "name": "Other Seller Change",
+    "email": "musa@gmail.com",
+    "phone": "",
+    "avatarUrl": "/images/avatar-placeholder.png",
+    "joinedDate": "2025-09-09T10:59:09.316Z"
+  },
+  "store": {
+    "name": "My Store",
+    "description": "",
+    "deliveryZones": "",
+    "openTime": "08:00",
+    "closeTime": "20:00"
+  },
+  "payment": {
+    "bankName": "",
+    "accountNumber": "",
+    "methods": [
+      "COD",
+      "Card",
+      "UPI"
+    ]
+  },
+  "delivery": {
+    "minOrder": 200,
+    "charge": 30,
+    "freeThreshold": 1000
+  },
+  "updatedAt": "2025-09-28T05:49:26.680Z"
+}

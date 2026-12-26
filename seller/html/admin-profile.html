@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin — Profile</title>
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+
+  <!-- existing main CSS -->
+  <link rel="stylesheet" href="/seller/css/support.css" />
+  <!-- profile specific CSS  -->
+  <link rel="stylesheet" href="/seller/css/admin-profile.css" />
+
+  <!-- Font Awesome  -->
+  <link rel="stylesheet" href="../../customer/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="/seller/css/account-gate.css">
+</head>
+<body class="admin">
+  <!-- NAV  -->
+  <nav class="navbar admin-navbar">
+    <div class="logo">
+      <img src="/images/logo.jpg" alt="KashCart Logo" />
+    </div>
+
+    <div class="nav-container">
+      <ul class="nav-links">
+        <li><a href="/customer/html/index.html">Store</a></li>
+        <li><a href="/seller/html/support.html">Support</a></li>
+        <div class="search">
+          <input type="text" id="global-search" placeholder="Search orders, products..." />
+          <button id="searchBtn">Search</button>
+        </div>
+
+        <!-- Profile link -->
+        <li>
+          <a href="/seller/html/admin-profile.html" class="profile-link">
+            <img src="/images/admin-avatar.avif" alt="Profile" class="profile-avatar">
+          </a>
+        </li>
+
+        <!-- Logout -->
+        <li>
+          <button id="logoutBtn" class="logout-btn">
+            <i class="fas fa-sign-out-alt"></i> Logout
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Shell -->
+  <div class="admin-shell">
+    <div class="page-inner">
+      <!-- SIDEBAR (reuse your existing sidebar markup) -->
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-top">
+          <div class="avatar">
+            <img src="/images/admin-avatar.avif" alt="admin avatar" />
+          </div>
+          <h4>Seller</h4>
+        </div>
+
+        <ul class="sidebar-nav">
+          <li><a href="/seller/html/dashboard.html"><i class="fa fa-chart-line"></i> Dashboard</a></li>
+          <li><a href="/seller/html/products.html"><i class="fa fa-box"></i> Products</a></li>
+          <li><a href="/seller/html/orders.html"><i class="fa fa-shopping-basket"></i> Orders</a></li>
+          <li><a href="/seller/html/customers.html"><i class="fa fa-users"></i> Customers</a></li>
+          <li><a href="/seller/html/reports.html"><i class="fa fa-file-alt"></i> Reports</a></li>
+          <li><a href="/seller/html/settings.html"><i class="fa fa-cog"></i> Settings</a></li>
+        </ul>
+
+        <button class="decor-icon" aria-label="Menu handle" title="Menu">
+          <i class="fa-solid fa-grip-lines-vertical"></i>
+        </button>     
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <main class="main-content">
+        <!-- Header -->
+        <div class="main-header">
+          <h1>Seller Profile</h1>
+          <div class="header-actions">
+            <button class="btn secondary" id="editProfileBtn"><i class="fa fa-pen"></i> Edit Profile</button>
+          </div>
+        </div>
+
+        <!-- PROFILE HERO -->
+        <section class="card profile-hero">
+          <div class="profile-hero-inner">
+            <div class="profile-avatar-large">
+              <img src="/images/admin-avatar.avif" alt="Admin avatar" />
+            </div>
+            <div class="profile-meta">
+              <h2 class="profile-name">Store Manager</h2>
+              <p class="profile-role">Seller</p>
+              <p class="profile-email">aisha@example.com</p>
+              <div class="profile-actions">
+                <button class="btn" id="changeAvatar">Change Avatar</button>
+                <button class="btn secondary" id="changePass">Change Password</button>
+              </div>
+            </div>
+
+            <div class="profile-stats">
+              <div class="stat">
+                <small>Products</small>
+                <h3>124</h3>
+              </div>
+              <div class="stat">
+                <small>Orders</small>
+                <h3>1,230</h3>
+              </div>
+              <div class="stat">
+                <small>Last login</small>
+                <h3>2 days ago</h3>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Two-column layout: Left = account details / activity; Right = quick settings -->
+        <div class="layout-two-col">
+          <!-- Left column -->
+          <div>
+            <section class="card">
+              <h3>Account Details</h3>
+              <div class="profile-details-grid">
+                <div><strong>Full name</strong><div class="muted">Aisha Khan</div></div>
+                <div><strong>Username</strong><div class="muted">aisha_admin</div></div>
+                <div><strong>Email</strong><div class="muted">aisha@example.com</div></div>
+                <div><strong>Phone</strong><div class="muted">+91 98765 43210</div></div>
+                <div><strong>Role</strong><div class="muted">Administrator</div></div>
+                <div><strong>Joined</strong><div class="muted">Jan 15, 2024</div></div>
+              </div>
+
+              <hr />
+
+              <h3 style="margin-top:12px">Recent Activity</h3>
+              <ul class="activity-list">
+                <li><span class="muted">2025-08-20</span> Updated product "Paneer (200g)"</li>
+                <li><span class="muted">2025-08-18</span> Processed order #12345</li>
+                <li><span class="muted">2025-08-10</span> Changed site settings</li>
+              </ul>
+              <button id="toggleActivity" class="btn small secondary" style="margin-top:8px">Show more</button>
+            </section>
+          </div>
+
+          <!-- Right column -->
+          <aside>
+            <section class="card summary-card">
+              <h3>Quick Actions</h3>
+              <div class="summary-item">
+                <span>Enable 2FA</span>
+                <button id="twofaBtn" class="btn small secondary">Enable</button>
+              </div>
+              <div class="summary-item">
+                <span>View audit logs</span>
+                <button id="auditBtn" class="btn small">Open</button>
+              </div>
+              <div class="summary-item">
+                <span>Export data</span>
+                <button id="exportBtn" class="btn small secondary">Export</button>
+              </div>
+            </section>
+
+            <section class="card">
+              <h3>About</h3>
+              <p class="muted" style="margin:0">
+                This seller account allows you to manage products, orders, and site settings. 
+              </p>
+              <p class="muted" style="margin:0">
+                You can update inventory, track customer activity, and review sales performance.
+              </p>
+              <p class="muted" style="margin:0">
+                Regularly check your notifications and keep your details secure for smooth operations.
+              </p>
+              <p class="muted" style="margin:0">
+                For the best experience, keep your profile details and store settings updated regularly.
+              </p>
+            </section>
+          </aside>
+        </div>
+         <!-- === Profile Modal (same pattern as Add Product modal) === -->
+  <div class="modal" id="profileModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card" role="document" aria-labelledby="profileModalTitle">
+      <h2 id="profileModalTitle">Edit Profile</h2>
+
+      <form id="profileModalForm">
+        <div class="modal-grid">
+          <div class="form-row">
+            <label for="modal_fullname">Full name</label>
+            <input type="text" id="modal_fullname" name="fullname" value="Aisha Khan" required />
+          </div>
+
+          <div class="form-row">
+            <label for="modal_email">Email</label>
+            <input type="email" id="modal_email" name="email" value="aisha@example.com" required />
+          </div>
+
+          <div class="form-row">
+            <label for="modal_phone">Phone</label>
+            <input type="tel" id="modal_phone" name="phone" value="+91 98765 43210" />
+          </div>
+
+          <div class="form-row">
+            <label for="modal_password">Password</label>
+            <input type="password" id="modal_password" name="password" placeholder="Enter new password or leave blank" />
+          </div>
+
+          <div class="form-row" style="grid-column:1/-1">
+            <label>Avatar</label>
+            <div class="image-uploader">
+              <div class="preview">
+                <img id="avatarPreview" src="/images/admin-avatar.avif" alt="preview" style="width:100%;height:100%;border-radius:8px;object-fit:cover" />
+              </div>
+              <div style="flex:1">
+                <!-- Hide the real file input; we’ll click it via the label -->
+                <input id="modal_avatar" name="avatar" type="file" accept="image/*" class="visually-hidden" />
+
+                <!-- Custom button that opens the file picker -->
+                <label for="modal_avatar" class="custom-file-btn">Choose Avatar</label>
+                <span id="fileName" class="file-name">No file chosen</span>
+
+                <div style="font-size:12px;color:var(--muted);margin-top:6px">
+                  Recommended: square image, ≤ 1MB.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn secondary" id="modalCancel">Cancel</button>
+          <button type="submit" class="btn small" id="modalSave">Save changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+      </main>
+    </div> <!-- /.page-inner -->
+
+    <!-- FOOTER - keep same as your dashboard/footer file -->
+    <footer class="admin-footer">
+      <div class="footer-columns">
+        <div class="column">
+          <h3>Useful Links</h3>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Return Policy</a></li>
+          </ul>
+        </div>
+        <div class="column">
+          <h3>Download App</h3>
+          <p>Coming soon on Android &amp; iOS</p>
+        </div>
+      </div>
+      <p class="copyright">© 2025 KashCart. All rights reserved.</p>
+    </footer>
+  </div> <!-- /.admin-shell -->
+
+  <div id="logoutModal" class="modal" aria-hidden="true">
+    <div class="modal-content small">
+      <h2>Confirm Logout</h2>
+      <p>Are you sure you want to logout?</p>
+      <div class="modal-actions">
+        <button id="cancelLogout" class="btn secondary">Cancel</button>
+        <button id="confirmLogout" class="btn danger">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- === Audit Logs Modal === -->
+  <div class="modal" id="auditModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card" role="document" aria-labelledby="auditModalTitle">
+      <h2 id="auditModalTitle">Recent Activity</h2>
+      <ul id="auditList" class="activity-list" style="max-height:320px; overflow:auto; margin-top:8px"></ul>
+      <div class="modal-actions">
+        <button type="button" class="btn secondary" id="auditClose">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toasts -->
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- JavaScript Files -->
+  <script>window.__API_BASE__='http://127.0.0.1:5001'</script>
+ <script src="/customer/javascript/email-lowercase.js" defer></script>
+
+  <!-- Auth client must load first and be a module -->
+  <script type="module" src="/seller/javascript/auth-client.js"></script>
+  <script type="module" src="/seller/javascript/account-gate.js"></script>
+
+  <!-- Non-module helpers can stay defer -->
+  <script defer src="/seller/javascript/nav-avatar.js"></script>
+  <script defer src="/seller/javascript/nav-search.js"></script>
+
+  <!-- Profile script is a module so it can import from auth-client -->
+  <script type="module" src="/seller/javascript/admin-profile.js"></script>
+
+</body>
+</html>

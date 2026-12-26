@@ -1,0 +1,64 @@
+/* ===== Seller Account Gate (global modal style) ===== */
+#accountGateModal { 
+  display: none; 
+  position: fixed; 
+  inset: 0; 
+  z-index: 1600; 
+  align-items: center; 
+  justify-content: center; 
+  background: rgba(10,12,20,0.42); 
+}
+
+#accountGateModal.show { 
+  display: flex; 
+}
+
+#accountGateModal .modal-card {
+  background: var(--card, #fff);
+  border-radius: 12px;
+  padding: 21px 33px !important;
+  box-shadow: var(--shadow-md, 0 12px 36px rgba(0,0,0,0.18));
+  max-width: 640px; /* increased width */
+  width: 90%;
+  text-align: center;
+}
+
+/* Buttons in the gate modal */
+#accountGateModal .btn { 
+  min-width: 120px; 
+  width: 140px;
+  padding: 8px 14px; 
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#accountGateModal .btn.danger {
+  background: #dc2626; /* red */
+  color: #fff;
+}
+
+#accountGateModal .btn.danger:hover {
+  filter: brightness(0.95);
+}
+
+/* When gate is open, lock body scroll */
+body.gate-open { 
+  overflow: hidden; 
+}
+
+/* Ensure gate modal buttons always use normal font weight */
+#accountGateModal .btn {
+  font-weight: 500 !important; /* override any global bold styles */
+}
+
+/* Optional: also normalize text and colors for consistency */
+#accountGateModal .btn {
+  letter-spacing: 0.2px;
+  font-size: 14px;
+}  
+
+#accountGateModal .modal-card { padding: 21px 33px !important; } 
+#accountGateModal p { white-space: nowrap; }
+#accountGateModal .modal-card { font-family: inherit !important; }
+

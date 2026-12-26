@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | KashCart</title>
+  <link rel="icon" type="image/png" href="/images/favicon.png">  
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/login.css">
+  <!-- Font Awesome CDN for eye icons -->
+  <link rel="stylesheet" href="../css/all.min.css">
+</head>
+<body>
+  <div class="role-banner-row">
+    <div id="role-banner">
+      You’re on <strong>Buyer Login</strong>.
+      <a id="switch-role-link" href="/seller/html/login.html?role=seller">Switch to Seller</a>
+    </div>
+  </div>
+
+  <div class="login-container">
+    <h2>Login to KashCart</h2>
+    
+    <form id="loginForm">
+      <input type="text" id="username" name="username" placeholder="Email or Username" required>
+      
+      <!-- Password input with Font Awesome toggle -->
+      <div class="password-container">
+        <input type="password" id="password" name="password" placeholder="Password" required>
+        <i class="fa-solid fa-eye toggle-password" id="togglePassword"></i>
+      </div>
+      
+      <button type="submit">Login</button>
+      <p id="error-msg"></p>
+    </form>
+
+    <p><a href="#" id="forgot-password">Forgot Password?</a></p>
+    <p>Don't have an account? <a href="../html/registration.html?role=buyer">Register here</a></p>
+  </div>
+
+  <script>window.__API_BASE__='http://127.0.0.1:5001'</script>
+  <script src="/customer/javascript/auth-client.js"></script>
+  <script src="../javascript/email-lowercase.js"></script>
+  <script src="../javascript/login.js"></script>
+  
+</body>
+</html>

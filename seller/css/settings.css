@@ -1,0 +1,320 @@
+/* settings.css - styles for admin/settings.html
+   Relies on :root variables defined in products.css (colors, radius, etc.)
+*/
+
+/* Root container adjustments */
+.settings-root {
+  padding: 0; /* .card handles visual padding */
+}
+
+/* Grid for the 4 settings sections */
+.settings-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 6px;
+}
+
+/* Stack on small screens */
+@media (max-width: 900px) {
+  .settings-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Each settings section looks like a card */
+.setting-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  padding: 28px;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* header row with title + edit button */
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* Title inside each section */
+.setting-title {
+  margin: 0;
+  font-size: 16px;
+  color: var(--accent);
+}
+
+/* Summary area (read-only compact view) */
+.setting-summary {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* single summary row */
+.summary-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(15,23,42,0.03);
+  padding: 8px 6px;
+}
+
+
+.summary-row .label {
+  color: var(--muted);
+  font-size: 13px;
+  flex: 0 0 30%;
+  text-align: left;
+}
+.summary-row .value {
+  color: var(--accent);
+  font-weight: 600;
+  flex: 1 1 auto;
+  text-align: right;
+  min-width: 120px;
+  font-size: 14px;
+}
+
+/* small avatar preview inside summary */
+.avatar-preview-small {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(15,23,42,0.04);
+  display: inline-block;
+}
+.avatar-preview-small img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Form basics re-use tokens from products.css */
+.setting-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Reuse .form-row concept (if used inside modals) */
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Two-column group inside modals */
+.grid-2 {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1fr 1fr;
+}
+@media (max-width: 520px) { .grid-2 { grid-template-columns: 1fr; } }
+
+/* Inputs style: inherit global tokens; ensure proper sizes inside modals */
+.modal-form input[type="text"],
+.modal-form input[type="email"],
+.modal-form input[type="number"],
+.modal-form input[type="password"],
+.modal-form input[type="time"],
+.modal-form textarea,
+.modal-form select {
+  font-size: 14px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(15,23,42,0.06);
+  background: transparent;
+}
+
+/* textarea sizing */
+.modal-form textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+/* avatar uploader */
+.avatar-uploader {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.avatar-preview {
+  width: 64px;
+  height: 64px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: linear-gradient(180deg,#fff,#f6f8fb);
+  border: 1px solid rgba(15,23,42,0.04);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.avatar-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* small muted text */
+.muted {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* checkbox row */
+.checkbox-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.checkbox-row label {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 14px;
+  color: var(--accent);
+}
+
+/* actions */
+.form-actions, .modal-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 6px;
+}
+
+/* button tuning inside settings */
+.setting-card .btn,
+.modal-card .btn {
+  min-width: 110px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* small size for top-right edit */
+.btn.small {
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+/* secondary button look */
+.btn.secondary {
+  background: transparent;
+  color: var(--primary);
+  border: 1px solid rgba(11,95,255,0.12);
+  box-shadow: none;
+}
+
+/* Modal base (use products.css modal tokens, we only fine-tune here) */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  align-items: center;
+  justify-content: center;
+  z-index: 1200;
+  backdrop-filter: blur(3px);
+  background: rgba(10,12,20,0.32);
+  padding: 20px;
+}
+.modal.show { display: flex; }
+.modal-card {
+  width: 720px;
+  max-width: 98%;
+  background: var(--card);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: var(--shadow-md);
+}
+.modal-card h2 { margin: 0 0 12px 0; font-size: 18px; color: var(--accent); }
+
+.modal-form .form-row {
+  margin-bottom: 16px; /* distance between fields in the modal */
+}
+
+/* Responsive smaller paddings */
+@media (max-width: 480px) {
+  .setting-card { padding: 14px; }
+  .setting-title { font-size: 15px; }
+  .modal-card { padding: 14px; }
+}
+
+.settings-root .header h1 {
+  margin-top: 30px;   /* adjust this value as needed */
+  margin-left: 30px;  /* adjust this value as needed */
+}
+
+/* Ensure navbar search button shows hand cursor across pages */
+.admin-navbar .search button,
+#searchBtn {
+  cursor: pointer;
+}
+.admin-navbar .search button:hover {
+  filter: brightness(0.95);
+}
+
+/* Reserve space so the bottom icon doesn't overlap last nav item */
+.sidebar { padding-bottom: 72px; }
+
+/* Bottom decorative handle */
+.sidebar .decor-icon {
+  position: absolute;       /* take it out of document flow */
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  width: calc(100% - 40px); /* inset nicely inside the sidebar */
+  height: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 12px;
+
+  color: #e5e7eb;           /* light icon on dark sidebar */
+  cursor: default;          /* decorative (change to pointer if clickable) */
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.02);
+  transition: background .2s ease, border-color .2s ease, box-shadow .2s ease, transform .12s ease;
+  z-index: 1;               /* safely above sidebar content */
+}
+
+.sidebar .decor-icon i {
+  font-size: 16px;          /* the “two lines” icon size */
+  line-height: 1;
+}
+
+/* Subtle hover lift (keep it classy) */
+.sidebar .decor-icon:hover {
+  background: rgba(255,255,255,0.04);
+  border-color: rgba(255,255,255,0.16);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+  transform: translateX(-50%) translateY(-1px);
+}
+
+/* Active press */
+.sidebar .decor-icon:active {
+  transform: translateX(-50%) translateY(0);
+}
+
+#confirmLogout {
+  background-color: #dc2626;
+  color: #fff;
+  font-size: 14px;
+}
+
+#cancelLogout {
+  background-color: #fff;
+  color: #111;
+}

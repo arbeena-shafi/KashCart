@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KashCart</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="icon" type="image/png" href="/images/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Main navigation bar with logo, links, search, and login/cart -->
+    <nav class="navbar">
+        <div class="logo">
+            <a href="/customer/html/index.html">
+              <img src="/images/logo.jpg" alt="KashCart Logo" />
+            </a>
+        </div>
+        <!-- Hamburger button for mobile navigation -->
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">
+          <i class="fas fa-bars"></i>
+        </button>
+        <div class="nav-container">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li class="search-item">
+                  <div class="search">
+                    <input type="text" placeholder="Search products..." />
+                    <button type="submit">Search</button>
+                  </div>
+                </li>
+                <li><a id="authLink" href="/customer/html/role-select.html">Login</a></li>
+                <li>
+                    <a href="/customer/html/cart.html" class="cart-icon">
+                      <span class="cart-text">Cart</span>
+                      <i class="fas fa-shopping-cart"></i>
+                      <span id="cart-count">0</span>
+                    </a>
+                  </li>
+            </ul>
+        </div>
+    </nav> 
+    <hr>
+
+    <!-- Hero section showing banner and bestselling products -->
+<section class="hero">
+
+    <!-- Left side banner image -->
+    <div class="hero-left">
+        <img src="/images/hero-banner.png" alt="Welcome Banner" class="hero-banner" />
+      </div>
+  
+    <!-- Right side list of bestselling items -->
+    <aside class="hero-right" role="complementary" aria-label="Bestselling products">
+      <h2>Bestsellers</h2>
+      <ul class="bestseller-list">
+        <li class="bestseller-item">
+          <img src="/images/category_images/apples.png" alt="Organic Apples">
+          <div class="b-item-info">
+            <div class="b-item-title">Apples</div>
+            <div class="b-item-desc">Crisp, sweet and juicy organic apples.</div>
+          </div>
+          <button class="btn-view-sellers" type="button">View sellers</button>
+        </li>
+  
+        <li class="bestseller-item">
+          <img src="/images/category_images/whitebread.png" alt="Fresh Bread">
+          <div class="b-item-info">
+            <div class="b-item-title">Fresh Bread</div>
+            <div class="b-item-desc">Soft and fluffy bread, perfect for sandwiches and toast.</div>
+          </div>
+          <button class="btn-view-sellers" type="button">View sellers</button>
+        </li>
+  
+        <li class="bestseller-item">
+          <img src="/images/category_images/milk.png" alt="Milk 1L">
+          <div class="b-item-info">
+            <div class="b-item-title">Milk</div>
+            <div class="b-item-desc">Fresh and creamy milk, sourced from local farms.</div>
+          </div>
+          <button class="btn-view-sellers" type="button">View sellers</button>
+        </li>
+  
+        <li class="bestseller-item">
+          <img src="/images/category_images/potatoes.png" alt="Potato 1kg">
+          <div class="b-item-info">
+            <div class="b-item-title">Potatoes</div>
+            <div class="b-item-desc">Fresh and starchy potatoes, perfect for curries and fries.</div>
+          </div>
+          <button class="btn-view-sellers" type="button">View sellers</button>
+        </li>
+      </ul>
+  
+      <!-- Button to open full bestselling items modal -->
+      <button class="btn-link" id="openBestsellerModal">View all bestselling items →</button>
+
+      <!-- Modal to display available sellers for a product -->
+      <div id="sellerModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="sellerModalTitle" style="display:none;">
+        <div class="modal-content seller-modal-content">
+          <button class="modal-close" id="closeSellerModal" aria-label="Close">&times;</button>
+          <h2 id="sellerModalTitle">Sellers</h2>
+          <div id="sellerListWrap" class="modal-list-wrap">
+            <!-- Seller list will be dynamically inserted here -->
+            <ul id="sellerList" class="modal-list"></ul>
+          </div>
+          <div style="text-align:right; margin-top:10px;">
+            <button class="modal-close" id="sellerModalDone" aria-label="Close">&times;</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+  
+  </section>
+  <hr>
+
+    <!-- Section displaying product categories -->
+<div class="categories-section">
+  <h2 class="categories-heading">Shop by Category</h2>
+
+  <section class="categories">
+      <div class="category">
+          <a href="/customer/categories/dairy.html">
+              <img src="/images/Diary.png" alt="Dairy, Bread and Eggs" />
+          </a>
+      </div>
+      <div class="category">
+          <a href="/customer/categories/snacks.html">
+              <img src="/images/snacks.png" alt="Snacks & Munchies" />
+          </a>
+      </div>
+      <div class="category">
+          <a href="/customer/categories/bakery.html">
+              <img src="/images/bakery.png" alt="Bakery" />
+          </a>
+      </div>
+      <div class="category">
+          <a href="/customer/categories/fruits.html">
+              <img src="/images/fruits.png" alt="Fruits" />
+          </a>
+      </div>
+      <div class="category">
+          <a href="/customer/categories/personalcare.html">
+              <img src="/images/Personal Care.jpg.png.png" alt="Personal Care" />
+          </a>
+      </div>
+      <div class="category">
+          <a href="/customer/categories/juices.html">
+              <img src="/images/cold drinks and juices.jpg.png.png" alt="Cold Drinks & Juices" />
+          </a>
+      </div>
+      <div class="category">
+          <a href="/customer/categories/breakfast.html">
+              <img src="/images/Breakfast and Instant Food.jpg.png.png" alt="Breakfast and Instant Food" />
+          </a>
+      </div>
+      <div class="category">
+          <a href="/customer/categories/rice.html">
+              <img src="/images/Atta, Rice and Dal.jpg.png.png" alt="Atta, Dal & Rice" />
+          </a>
+      </div>
+      <div class="category">
+          <a href="/customer/categories/masala.html">
+              <img src="/images/Masala, Oil and More.jpg.png.png" alt="Masala, Oil & More" />
+          </a>
+      </div>
+      <div class="category">
+          <a href="/customer/categories/sauces.html">
+              <img src="/images/Sauces and Spreads.jpg.png.png" alt="Sauces and Spreads" />
+          </a>
+      </div>
+      <div class="category">
+          <a href="/customer/categories/babycare.html">
+              <img src="/images/Baby Care.jpg.png.png" alt="Baby Care" />
+          </a>
+      </div>
+      <div class="category">
+          <a href="/customer/categories/cleaningessentials.html">
+              <img src="/images/Cleaning Essentials.jpg.png.png" alt="Cleaning Essentials" />
+          </a>
+      </div>
+  </section>
+</div>
+
+    <!-- Footer with links, categories, and social media -->
+    <footer class="footer">
+        <div class="footer-columns">
+            <div class="column">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                    <li><a href="../html/orders.html">Track Order</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="column">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="../categories/dairy.html">Dairy, Milk & Eggs</a></li>
+                    <li><a href="../categories/snacks.html">Snacks & Munchies</a></li>
+                    <li><a href="../categories/cleaningessentials.html">Cleaning Essentials</a></li>
+                    <li><a href="../categories/juices.html">Cold Drinks & Juices</a></li>
+                </ul>
+            </div>
+            <div class="column">
+              <h3 id="download-app-text">Download App</h3>
+              <p>Coming soon on Android &amp; iOS</p>
+              <div class="socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+          <p class="copyright">© 2025 KashCart. All rights reserved.</p>
+    </footer>
+
+    <!-- Modal showing all bestselling items -->
+<div id="bestsellerModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bestsellerModalTitle">
+    <div class="modal-content">
+      <button class="modal-close" id="closeBestsellerModal" aria-label="Close">&times;</button>
+  
+      <h2 id="bestsellerModalTitle">Bestselling Items</h2>
+  
+      <div class="modal-list-wrap">
+        <ul class="bestseller-list modal-list">
+          <!-- Same structure used for displaying bestseller items -->
+          <li class="bestseller-item" data-product-id="fruits-34">
+            <img src="/images/category_images/apples.png" alt="Organic Apples">
+            <div class="b-item-info">
+              <div class="b-item-title">Apples</div>
+              <div class="b-item-desc">Crisp, sweet and juicy organic apples.</div>
+            </div>
+            <button class="btn-view-sellers" type="button">View sellers</button>
+          </li>
+  
+          <li class="bestseller-item" data-product-id="bakery-16">
+            <img src="/images/category_images/whitebread.png" alt="Fresh Bread">
+            <div class="b-item-info">
+              <div class="b-item-title">Fresh Bread</div>
+              <div class="b-item-desc">Soft and fluffy bread, perfect for sandwiches and toast.</div>
+            </div>
+            <button class="btn-view-sellers" type="button">View sellers</button>
+          </li>
+  
+          <li class="bestseller-item" data-product-id="dairy-1">
+            <img src="/images/category_images/milk.png" alt="Milk 1L">
+            <div class="b-item-info">
+              <div class="b-item-title">Milk 1L</div>
+              <div class="b-item-desc">Fresh and creamy milk, sourced from local farms.</div>
+            </div>
+            <button class="btn-view-sellers" type="button">View sellers</button>
+          </li>
+  
+          <li class="bestseller-item" data-product-id="vegetables-38">
+            <img src="/images/category_images/potatoes.png" alt="Potato 1kg">
+            <div class="b-item-info">
+              <div class="b-item-title">Potato 1kg</div>
+              <div class="b-item-desc">Fresh and starchy potatoes, perfect for curries and fries.</div>
+            </div>
+            <button class="btn-view-sellers" type="button">View sellers</button>
+          </li>
+  
+          <!-- Additional items follow the same structure -->
+          <li class="bestseller-item" data-product-id="fruits-37">
+            <img src="/images/category_images/tomatoes.png" alt="Tomato">
+            <div class="b-item-info"><div class="b-item-title">Tomatoes</div>
+            <div class="b-item-desc">Fresh and yummy tomatoes, perfect for cooking.</div>
+            </div>
+            <button class="btn-view-sellers" type="button">View sellers</button>
+          </li>
+  
+          <li class="bestseller-item" data-product-id="fruits-35">
+            <img src="/images/category_images/banana.png" alt="Banana">
+            <div class="b-item-info"><div class="b-item-title">Bananas</div>
+            <div class="b-item-desc">Sweet and ripe bananas, great for snacking.</div>
+            </div>
+            <button class="btn-view-sellers" type="button">View sellers</button>
+          </li>
+  
+          <li class="bestseller-item" data-product-id="dairy-2">
+            <img src="/images/category_images/cheese.png" alt="Cheese">
+            <div class="b-item-info"><div class="b-item-title">Cheese</div>
+            <div class="b-item-desc">Creamy and delicious cheese, perfect for sandwiches and cooking.</div>
+            </div>
+            <button class="btn-view-sellers" type="button">View sellers</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript files for authentication, UI behavior, and features -->
+  <script>window.__API_BASE__='http://127.0.0.1:5001'</script>
+  <script src="../javascript/auth-client.js"></script>
+  <script src="/customer/javascript/navbar.js"></script>
+  <script src="../javascript/cartCount.js"></script>
+  <script src="../javascript/navSearch.js"></script>
+  <script src="../javascript/loadBestsellers.js"></script>
+  <script src="/customer/javascript/index.js"></script>
+  <script src="/customer/javascript/addToCart.js"></script>
+  <script src="/customer/javascript/sellerSearch.js"></script>
+
+</body>
+</html>
